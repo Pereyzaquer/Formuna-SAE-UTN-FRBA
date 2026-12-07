@@ -1,0 +1,72 @@
+(Japanese_coding: sjis)
+(function "ECS_227049"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2015-09-08-07:09:04)
+    (utime 2025-01-22-16:53:39)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+        (port "3" (symbPinId 3) (portType INOUT))
+    )
+    (property "symbolName" "SBAT54SLT1G")
+)
+
+
+(pinAssign "ECS_227049"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2015-09-08-07:09:04)
+    (utime 2025-01-22-16:53:39)
+    (interface
+        (port "1" (symbPinId 1) (portName "A") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "K") (portType INOUT))
+        (port "3" (symbPinId 3) (portName "K-A") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_227049")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+                (port "3" (match "3"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "SBAT54SLT1G")
+)
+
+
+(part "SBAT54SLT1G"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2015-09-08-07:09:04)
+    (utime 2025-01-22-16:53:39)
+    (packageRef "SBAT54SLT1G")
+    (pinAssignRef "ECS_227049")
+    (interface
+        (port "1" (symbPinId 1) (portName "A") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "K") (portType INOUT))
+        (port "3" (symbPinId 3) (portName "K-A") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "NO")
+    (property "refDesPrefix" "D")
+    (property "description" "Extremely Fast Switching Speed; Low Forward Voltage 0.35 Volts (Typ) @ IF = 10 mAdc; These Devices are Pb-Free, Halogen Free/BFR Free and are RoHS Compliant; S Prefix for Automotive and Other Applications Requiring Unique Site and Control Change Requirements; AECQ101 Qualified and PPAP Capable")
+    (property "Manufacturer_Name" "onsemi")
+    (property "Manufacturer_Part_Number" "SBAT54SLT1G")
+    (property "Mouser_Part_Number" "863-SBAT54SLT1G")
+    (property "Mouser_Price/Stock" "https://www.mouser.co.uk/ProductDetail/onsemi/SBAT54SLT1G?qs=vhu28TeoNRj2NIUbYJR3sA%3D%3D")
+    (property "Arrow_Part_Number" "SBAT54SLT1G")
+    (property "Arrow_Price/Stock" "https://www.arrow.com/en/products/sbat54slt1g/on-semiconductor.html?utm_currency=USD&region=asia")
+    (property "Datasheet_Link" "https://www.onsemi.com/pub/Collateral/BAT54SLT1-D.PDF")
+    (property "compAreaTopHeight" 1.11)
+)
+
+

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--/19249397/896555/2.50/2/3/Connector/-->
+<quadcept_library>
+  <setting unit="mil" />
+  <textstyle name="Default" height="47.244094488189" strokewidth="7.8740157480315" charwidth="47.244094488189" />
+  <textstyle name="Dimension" height="19.6850393700787" strokewidth="0" charwidth="19.6850393700787" />
+  <textstyle name="H127W0635TH00762" height="50" strokewidth="3" charwidth="25" />
+  <textstyle name="H15W15TH02" height="59.0551181102362" strokewidth="7.8740157480315" charwidth="59.0551181102362" />
+  <padstyle name="s153_h102" surface="False" plated="True" isvia="False" nopaste="True" nomask="True" complex="False" holesize="40.15748031496">
+    <padshape layer="TOP" shape="square" width="60.23622047244" height="60.23622047244" />
+    <padshape layer="TOP_SOLDER_MASK" shape="square" width="68.110236220472" height="68.110236220472" />
+    <padshape layer="INNER" shape="square" width="60.23622047244" height="60.23622047244" />
+    <padshape layer="BOTTOM" shape="square" width="60.23622047244" height="60.23622047244" />
+    <padshape layer="BOTTOM_SOLDER_MASK" shape="square" width="68.110236220472" height="68.110236220472" />
+  </padstyle>
+  <padstyle name="c153_h102" surface="False" plated="True" isvia="False" nopaste="True" nomask="True" complex="False" holesize="40.15748031496">
+    <padshape layer="TOP" shape="round" width="60.23622047244" height="60.23622047244" />
+    <padshape layer="TOP_SOLDER_MASK" shape="round" width="68.110236220472" height="68.110236220472" />
+    <padshape layer="INNER" shape="round" width="60.23622047244" height="60.23622047244" />
+    <padshape layer="BOTTOM" shape="round" width="60.23622047244" height="60.23622047244" />
+    <padshape layer="BOTTOM_SOLDER_MASK" shape="round" width="68.110236220472" height="68.110236220472" />
+  </padstyle>
+  <footprint name="68001402HLF" originx="0" originy="0" pickpointx="0" pickpointy="0">
+    <pcbpin number="1" name="1" style="s153_h102" originx="0" originy="0" rotation="90" />
+    <pcbpin number="2" name="2" style="c153_h102" originx="99.999999999999" originy="0" rotation="90" />
+    <line layer="TOP_ASSEMBLY" originx="-49.999999999999" originy="47.440944881889" endx="150" endy="47.440944881889" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="150" originy="47.440944881889" endx="150" endy="-47.440944881889" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="150" originy="-47.440944881889" endx="-49.999999999999" endy="-47.440944881889" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="-49.999999999999" originy="-47.440944881889" endx="-49.999999999999" endy="47.440944881889" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="-49.999999999999" originy="47.440944881889" endx="150" endy="47.440944881889" width="7.8740157480314" />
+    <line layer="TOP_SILKSCREEN" originx="150" originy="47.440944881889" endx="150" endy="-47.440944881889" width="7.8740157480314" />
+    <line layer="TOP_SILKSCREEN" originx="150" originy="-47.440944881889" endx="-49.999999999999" endy="-47.440944881889" width="7.8740157480314" />
+    <line layer="TOP_SILKSCREEN" originx="-49.999999999999" originy="-47.440944881889" endx="-49.999999999999" endy="47.440944881889" width="7.8740157480314" />
+    <line layer="TOP_PLACE_BOUND" originx="-89.370078740156" originy="86.811023622046" endx="189.37007874016" endy="86.811023622046" width="3.9370078740157" />
+    <line layer="TOP_PLACE_BOUND" originx="189.37007874016" originy="86.811023622046" endx="189.37007874016" endy="-86.811023622046" width="3.9370078740157" />
+    <line layer="TOP_PLACE_BOUND" originx="189.37007874016" originy="-86.811023622046" endx="-89.370078740156" endy="-86.811023622046" width="3.9370078740157" />
+    <line layer="TOP_PLACE_BOUND" originx="-89.370078740156" originy="-86.811023622046" endx="-89.370078740156" endy="86.811023622046" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="0" originy="-62.992125984251" endx="0" endy="-62.992125984251" width="3.9370078740157" />
+    <arc layer="TOP_SILKSCREEN" originx="-2.7318479936642E-15" originy="-64.960629921259" startangle="90.0" sweepangle="180.0" radius="1.9685039370078" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="0" originy="-66.929133858267" endx="0" endy="-66.929133858267" width="3.9370078740157" />
+    <arc layer="TOP_SILKSCREEN" originx="-2.7318479936642E-15" originy="-64.960629921259" startangle="-90.0" sweepangle="180.0" radius="1.9685039370078" width="3.9370078740157" />
+  </footprint>
+  <symbol name="68001-402HLF" originx="0" originy="0">
+    <line originx="200" originy="100" endx="600" endy="100" width="0" />
+    <line originx="600" originy="-200" endx="600" endy="100" width="0" />
+    <line originx="600" originy="-200" endx="200" endy="-200" width="0" />
+    <line originx="200" originy="100" endx="200" endy="-200" width="0" />
+    <sympin number="1" originx="200" originy="0" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="0" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="1" />
+      <text name="pindes" originx="140" originy="20" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="1" />
+    </sympin>
+    <sympin number="2" originx="200" originy="-100" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-100" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="2" />
+      <text name="pindes" originx="140" originy="-80" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="2" />
+    </sympin>
+  </symbol>
+  <component name="68001-402HLF" designatorprefix="J" height="337.79527559055" footprint="68001402HLF">
+    <comppin designator="1" sympin="1" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="1" />
+    <comppin designator="2" sympin="2" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="2" />
+    <attached_symbol gate="1" name="68001-402HLF" />
+    <pinmap designator="1" footprintpin="1" />
+    <pinmap designator="2" footprintpin="2" />
+    <text name="Datasheet" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/68000.pdf" />
+    <text name="Description" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="BergStik, Board to Board connector, Unshrouded vertical header, Through Hole, Single Row, , 2 Positions, 2.54 mm (0.100in) Pitch." />
+    <text name="Manufacturer_Name" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="Amphenol" />
+    <text name="Manufacturer_Part_Number" originx="650" originy="200" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="68001-402HLF" />
+    <text name="Mouser Part Number" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="" />
+    <text name="Mouser Price/Stock" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="" />
+    <text name="Arrow Part Number" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="" />
+    <text name="Arrow Price/Stock" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="" />
+  </component>
+</quadcept_library>

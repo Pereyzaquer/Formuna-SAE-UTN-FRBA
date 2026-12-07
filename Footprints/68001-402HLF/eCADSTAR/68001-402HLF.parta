@@ -1,0 +1,68 @@
+(Japanese_coding: sjis)
+(function "ECS_19249397"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2025-12-06-06:10:20)
+    (utime 2025-12-06-06:10:20)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+    )
+    (property "symbolName" "68001-402HLF")
+)
+
+
+(pinAssign "ECS_19249397"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2025-12-06-06:10:20)
+    (utime 2025-12-06-06:10:20)
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_19249397")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "68001-402HLF")
+)
+
+
+(part "68001-402HLF"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2025-12-06-06:10:20)
+    (utime 2025-12-06-06:10:20)
+    (packageRef "68001-402HLF")
+    (pinAssignRef "ECS_19249397")
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "YES")
+    (property "refDesPrefix" "J")
+    (property "description" "BergStik, Board to Board connector, Unshrouded vertical header, Through Hole, Single Row, , 2 Positions, 2.54 mm (0.100in) Pitch.")
+    (property "Manufacturer_Name" "Amphenol")
+    (property "Manufacturer_Part_Number" "68001-402HLF")
+    (property "Mouser_Part_Number" "")
+    (property "Mouser_Price/Stock" "")
+    (property "Arrow_Part_Number" "")
+    (property "Arrow_Price/Stock" "")
+    (property "Datasheet_Link" "https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/68000.pdf")
+    (property "compAreaTopHeight" 8.58)
+)
+
+

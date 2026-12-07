@@ -1,0 +1,68 @@
+(Japanese_coding: sjis)
+(function "ECS_443746"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2020-04-29-11:13:31)
+    (utime 2023-03-07-16:10:32)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+    )
+    (property "symbolName" "0467_250NR")
+)
+
+
+(pinAssign "ECS_443746"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2020-04-29-11:13:31)
+    (utime 2023-03-07-16:10:32)
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_443746")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "0467_250NR")
+)
+
+
+(part "0467_250NR"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2020-04-29-11:13:31)
+    (utime 2023-03-07-16:10:32)
+    (packageRef "0467_250NR")
+    (pinAssignRef "ECS_443746")
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "YES")
+    (property "refDesPrefix" "F")
+    (property "description" "Littelfuse 0.25A FF Non-Resettable Surface Mount Fuses, 32 V")
+    (property "Manufacturer_Name" "LITTELFUSE")
+    (property "Manufacturer_Part_Number" "0467.250NR")
+    (property "Mouser_Part_Number" "576-0467.250NR")
+    (property "Mouser_Price/Stock" "https://www.mouser.co.uk/ProductDetail/Littelfuse/0467250NR?qs=KOeOmFnJLTqloV7e3LA8Cg%3D%3D")
+    (property "Arrow_Part_Number" "0467.250NR")
+    (property "Arrow_Price/Stock" "https://www.arrow.com/en/products/0467-250nr/littelfuse.html?utm_currency=USD&region=nac")
+    (property "Datasheet_Link" "https://www.littelfuse.com/~/media/electronics/datasheets/fuses/littelfuse_fuse_467_datasheet.pdf.pdf")
+    (property "compAreaTopHeight" 0.432)
+)
+
+

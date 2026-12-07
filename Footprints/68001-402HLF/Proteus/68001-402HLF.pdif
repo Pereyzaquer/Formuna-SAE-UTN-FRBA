@@ -1,0 +1,116 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "68001-402HLF"
+   (description "BergStik, Board to Board connector, Unshrouded vertical header, Through Hole, Single Row, , 2 Positions, 2.54 mm (0.100in) Pitch.")
+   (family "CON")
+   (package "68001402HLF")
+   (attribute "Datasheet Link" "https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/68000.pdf")
+   (attribute "Geometry.Height" "8.58mm")
+   (attribute "Manufacturer_Name" "Amphenol")
+   (attribute "Manufacturer_Part_Number" "68001-402HLF")
+   (attribute "Mouser Part Number" "")
+   (attribute "Mouser Price/Stock" "")
+   (attribute "Arrow Part Number" "")
+   (attribute "Arrow Price/Stock" "")
+   (gate
+    (symbol "68001-402HLF")
+    (pin "1" 1 PS)
+    (pin "2" 2 PS)
+   )
+  )
+  (symbol "68001-402HLF"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 100) (pt 600 100) (pt 600 -200) (pt 200 -200) (pt 200 100) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "68001402HLF"
+   (units MM)
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -1.27 1.205)
+      (pt 3.81 1.205)
+      (pt 3.81 -1.205)
+      (pt -1.27 -1.205)
+      (pt -1.27 1.205))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed true)
+      (pt -1.27 1.205)
+      (pt 3.81 1.205)
+      (pt 3.81 -1.205)
+      (pt -1.27 -1.205)
+      (pt -1.27 1.205))))
+   (layer OCCA
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -2.27 2.205)
+      (pt 4.81 2.205)
+      (pt 4.81 -2.205)
+      (pt -2.27 -2.205)
+      (pt -2.27 2.205))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt 0 -1.6)
+      (arc (pt 0.000 -1.600) (pt -0.050 -1.700) (pt 0.050 -1.600) (start 180.0) (sweep 90.0))
+      (pt 0 -1.7)
+      (arc (pt 0.000 -1.700) (pt -0.050 -1.700) (pt 0.050 -1.600) (start 180.0) (sweep -90.0))
+      (pt 0 -1.6))))
+   (leg 1 (pt 0.000 0.000) (padstack 0))
+   (leg 2 (pt 2.540 0.000) (padstack 2))
+   (padstack 0
+    (hole 1.02)
+    (plated true)
+    (pad (layer TCOP) (square 1.530))
+    (pad (layer INNER) (round 1.530))
+    (pad (layer BCOP) (square 1.530))
+   )
+   (padstack 2
+    (hole 1.02)
+    (plated true)
+    (pad (layer TCOP) (round 1.530))
+    (pad (layer INNER) (round 1.530))
+    (pad (layer BCOP) (round 1.530))
+   )
+   (model "68001-402HLF.stp"
+    (euler 0 0 0)
+    (offset 0 0 0)
+   )
+  )
+ )
+)
