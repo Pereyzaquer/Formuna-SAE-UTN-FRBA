@@ -13,7 +13,7 @@ El sistema usa **dos canales redundantes** de lectura del pedal y toma como refe
 ├── Footprints/    Footprints, símbolos y modelos 3D de cada componente
 ├── Datasheets/    Hojas de datos
 ├── Modelo/        Modelos asociados al proyecto
-└── Imagenes/      Capturas del esquemático y renders 3D del PCB
+└── assets/      Capturas del esquemático y renders 3D del PCB
 ```
 
 ## Esquemáticos
