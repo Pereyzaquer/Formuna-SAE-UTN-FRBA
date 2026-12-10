@@ -621,49 +621,50 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Conn_01x02_Pin"
+		(symbol "2026-11-12_19-43-52:HSA25470RJ"
 			(pin_names
-				(offset 1.016)
-				(hide yes)
+				(offset 0.254)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "J"
-				(at 0 2.54 0)
+			(property "Reference" "R"
+				(at 5.715 3.81 0)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.524 1.524)
 					)
 				)
 			)
-			(property "Value" "Conn_01x02_Pin"
-				(at 0 -5.08 0)
+			(property "Value" "HSA25470RJ"
+				(at 6.35 -3.81 0)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.524 1.524)
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "RES_HSA25_TYCO_TYC"
 				(at 0 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
+						(italic yes)
 					)
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773035&DocType=Data+Sheet&DocLang=English&PartCntxt=4-1625971-9&DocFormat=pdf"
 				(at 0 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
+						(italic yes)
 					)
 					(hide yes)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x02, script generated"
+			(property "Description" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -680,7 +681,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "connector"
+			(property "ki_keywords" "HSA25470RJ"
 				(at 0 0 0)
 				(effects
 					(font
@@ -689,7 +690,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(property "ki_fp_filters" "RES_HSA25_TYCO_TYC"
 				(at 0 0 0)
 				(effects
 					(font
@@ -698,35 +699,13 @@
 					(hide yes)
 				)
 			)
-			(symbol "Conn_01x02_Pin_1_1"
-				(rectangle
-					(start 0.8636 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
+			(symbol "HSA25470RJ_1_1"
 				(polyline
 					(pts
-						(xy 1.27 0) (xy 0.8636 0)
+						(xy 2.54 0) (xy 3.175 1.27)
 					)
 					(stroke
-						(width 0.1524)
+						(width 0.2032)
 						(type default)
 					)
 					(fill
@@ -735,20 +714,98 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+						(xy 3.175 1.27) (xy 4.445 -1.27)
 					)
 					(stroke
-						(width 0.1524)
+						(width 0.2032)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "Pin_1"
+				(polyline
+					(pts
+						(xy 4.445 -1.27) (xy 5.715 1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.715 1.27) (xy 6.985 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.985 -1.27) (xy 8.255 1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.255 1.27) (xy 9.525 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 9.525 -1.27) (xy 10.16 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 0 180)
+					(length 2.54)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -763,10 +820,114 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 3.81)
-					(name "Pin_2"
+			)
+			(symbol "HSA25470RJ_1_2"
+				(polyline
+					(pts
+						(xy -1.27 8.255) (xy 1.27 9.525)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 5.715) (xy 1.27 6.985)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 3.175) (xy 1.27 4.445)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy -1.27 3.175)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 9.525) (xy 0 10.16)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 6.985) (xy -1.27 8.255)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 4.445) (xy -1.27 5.715)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 12.7 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 90)
+					(length 2.54)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -777,6 +938,199 @@
 						(effects
 							(font
 								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "39310020:39310020"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 4.1656 5.3086 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "39310020"
+				(at 4.8006 -1.0414 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "39310020:CONN_SD-5566-002_02_MOL"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://snapeda.s3.amazonaws.com/datasheets/molexdatasheets06282021/5566+part+1.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mini-Fit Jr. Vertical Header, 4.20mm Pitch, Dual Row, 2 Circuits, without Snap-in Plastic Peg PCB Lock, Tin, Natural"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "DATASHEET_URL" "https://snapeda.s3.amazonaws.com/datasheets/molexdatasheets06282021/5566+part+1.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MANUFACTURER" "Molex"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MFR_NAME" "Molex"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MPN" "39310020"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/39310020/Molex/view-part/"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(symbol "39310020_0_0"
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 5.08 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -5.08) (xy 12.7 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 2.54) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 -5.08) (xy 12.7 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -3244,6 +3598,12 @@
 		(uuid "8cc0a5f9-7487-41ab-a19c-365562e1e6cd")
 	)
 	(junction
+		(at 119.38 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06720687-7f96-4954-8e1f-675554ce2573")
+	)
+	(junction
 		(at 184.15 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3298,12 +3658,6 @@
 		(uuid "3f206712-a805-4e62-b49b-0a4895c53dab")
 	)
 	(junction
-		(at 71.12 95.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3f5f4411-2aa7-4374-a5bb-776f0f7e8296")
-	)
-	(junction
 		(at 273.05 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3352,16 +3706,10 @@
 		(uuid "6c1f30dc-b5c9-4d8c-bb96-d94cfec0fdca")
 	)
 	(junction
-		(at 119.38 162.56)
+		(at 58.42 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7730a666-0868-4bcf-aab6-3332b9df1404")
-	)
-	(junction
-		(at 69.85 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "828ee3d3-aede-4015-a57a-d0c73a7b1369")
+		(uuid "6eaace4e-9c8c-499d-8fa1-64e0ec306c9e")
 	)
 	(junction
 		(at 139.7 101.6)
@@ -3370,10 +3718,28 @@
 		(uuid "9b792a6f-5e12-472b-ba89-034d5be7fd11")
 	)
 	(junction
+		(at 212.09 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9c6d947e-2295-4701-b661-1b9cbc4951a7")
+	)
+	(junction
+		(at 71.12 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9d1f862f-e406-42e6-9d3b-965475030c5c")
+	)
+	(junction
 		(at 43.18 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9dc7f923-221b-4033-a9df-5a058949ed31")
+	)
+	(junction
+		(at 69.85 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a38e066e-f03d-4564-b092-4fbdf0bf20b1")
 	)
 	(junction
 		(at 62.23 163.83)
@@ -3411,15 +3777,9 @@
 		(color 0 0 0 0)
 		(uuid "e02a60e6-a6bf-480e-a7af-5d5cb1d14554")
 	)
-	(junction
-		(at 212.09 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e3a491aa-b0b5-48f2-8d8f-1a40fb8981bf")
-	)
 	(wire
 		(pts
-			(xy 71.12 95.25) (xy 85.09 95.25)
+			(xy 71.12 92.71) (xy 85.09 92.71)
 		)
 		(stroke
 			(width 0)
@@ -3459,7 +3819,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 97.79) (xy 69.85 97.79)
+			(xy 63.5 95.25) (xy 69.85 95.25)
 		)
 		(stroke
 			(width 0)
@@ -3469,7 +3829,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 88.9) (xy 71.12 95.25)
+			(xy 71.12 88.9) (xy 71.12 92.71)
 		)
 		(stroke
 			(width 0)
@@ -3556,16 +3916,6 @@
 			(type default)
 		)
 		(uuid "1e718b13-d6ac-48ce-8d38-0a1b589117bf")
-	)
-	(wire
-		(pts
-			(xy 109.22 160.02) (xy 119.38 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "260f3052-8425-4db5-9129-bcf95b31b5bf")
 	)
 	(wire
 		(pts
@@ -3849,6 +4199,16 @@
 	)
 	(wire
 		(pts
+			(xy 234.95 119.38) (xy 237.49 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ecf8dd3-0969-4c2d-9725-c2d86be6dbae")
+	)
+	(wire
+		(pts
 			(xy 69.85 168.91) (xy 69.85 175.26)
 		)
 		(stroke
@@ -3866,16 +4226,6 @@
 			(type default)
 		)
 		(uuid "527aabf4-8776-4fc3-91f2-e84b417a2c2c")
-	)
-	(wire
-		(pts
-			(xy 232.41 119.38) (xy 237.49 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52bb29e6-978d-4978-9b17-dee5192ca1dc")
 	)
 	(wire
 		(pts
@@ -3919,7 +4269,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 99.06) (xy 119.38 99.06)
+			(xy 116.84 99.06) (xy 119.38 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3999,7 +4349,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 151.13) (xy 64.77 151.13)
+			(xy 69.85 148.59) (xy 60.96 148.59)
 		)
 		(stroke
 			(width 0)
@@ -4089,7 +4439,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 106.68) (xy 85.09 95.25)
+			(xy 85.09 106.68) (xy 85.09 92.71)
 		)
 		(stroke
 			(width 0)
@@ -4129,7 +4479,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 151.13) (xy 69.85 158.75)
+			(xy 69.85 148.59) (xy 69.85 158.75)
 		)
 		(stroke
 			(width 0)
@@ -4149,7 +4499,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 160.02) (xy 86.36 148.59)
+			(xy 86.36 160.02) (xy 86.36 146.05)
 		)
 		(stroke
 			(width 0)
@@ -4189,7 +4539,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 97.79) (xy 69.85 105.41)
+			(xy 69.85 95.25) (xy 69.85 105.41)
 		)
 		(stroke
 			(width 0)
@@ -4339,7 +4689,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 148.59) (xy 69.85 148.59)
+			(xy 86.36 146.05) (xy 69.85 146.05)
 		)
 		(stroke
 			(width 0)
@@ -4379,7 +4729,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 101.6) (xy 119.38 101.6)
+			(xy 116.84 101.6) (xy 119.38 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4396,6 +4746,16 @@
 			(type default)
 		)
 		(uuid "907aadef-5f9e-40b9-8376-ab53e0f19645")
+	)
+	(wire
+		(pts
+			(xy 58.42 66.04) (xy 58.42 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9099df8e-081e-4b5d-8d46-12e18f7d613d")
 	)
 	(wire
 		(pts
@@ -4426,6 +4786,16 @@
 			(type default)
 		)
 		(uuid "9215ef36-6133-4149-b679-b1938ddab702")
+	)
+	(wire
+		(pts
+			(xy 58.42 60.96) (xy 58.42 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92fb3a64-cf24-4901-978b-d9c474c5c50b")
 	)
 	(wire
 		(pts
@@ -4536,16 +4906,6 @@
 			(type default)
 		)
 		(uuid "a6ab3b39-a48f-4f78-9bbe-2ea026974142")
-	)
-	(wire
-		(pts
-			(xy 212.09 119.38) (xy 224.79 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a84db86a-750c-4653-97fd-8d6e0e97be24")
 	)
 	(wire
 		(pts
@@ -4719,7 +5079,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 43.18) (xy 38.1 43.18)
+			(xy 33.02 43.18) (xy 50.8 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4746,6 +5106,16 @@
 			(type default)
 		)
 		(uuid "c5c2e89a-a0ad-4db0-b3bb-594d1c86a072")
+	)
+	(wire
+		(pts
+			(xy 212.09 119.38) (xy 222.25 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5dcabcb-889b-44e9-9d00-542585c7ffc9")
 	)
 	(wire
 		(pts
@@ -4779,7 +5149,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 95.25) (xy 71.12 95.25)
+			(xy 63.5 92.71) (xy 71.12 92.71)
 		)
 		(stroke
 			(width 0)
@@ -4806,16 +5176,6 @@
 			(type default)
 		)
 		(uuid "c92b579d-23a0-4a92-a8b8-3980f495d761")
-	)
-	(wire
-		(pts
-			(xy 69.85 146.05) (xy 69.85 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c98bb88b-eb84-4aff-a007-2a0f4182009f")
 	)
 	(wire
 		(pts
@@ -4859,16 +5219,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 43.18) (xy 50.8 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1304e54-b92c-44cd-bb77-0bdc8f6df11e")
-	)
-	(wire
-		(pts
 			(xy 219.71 29.21) (xy 222.25 29.21)
 		)
 		(stroke
@@ -4876,16 +5226,6 @@
 			(type default)
 		)
 		(uuid "d2847673-46a9-4f4e-b604-c46f38616562")
-	)
-	(wire
-		(pts
-			(xy 109.22 162.56) (xy 119.38 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3c6271b-cd8d-4ee3-ac8c-03ef7377870c")
 	)
 	(wire
 		(pts
@@ -5079,7 +5419,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 148.59) (xy 69.85 148.59)
+			(xy 60.96 146.05) (xy 69.85 146.05)
 		)
 		(stroke
 			(width 0)
@@ -5168,7 +5508,7 @@
 		(uuid "77b89a40-980d-45fc-9aa4-953c1fd13f48")
 	)
 	(label "VRprec-"
-		(at 222.25 119.38 180)
+		(at 220.98 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5480,6 +5820,203 @@
 				)
 				(justify right)
 				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V0")
+		(at 58.42 60.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "141af6a8-5068-4803-913c-45414f04461b")
+		(property "Reference" "#PWR037"
+			(at 58.42 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "12V_SDC"
+			(at 58.42 56.642 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V0\""
+			(at 58.42 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b102c349-9307-4af7-b160-cfae980cc5e1")
+		)
+		(instances
+			(project "Precarga UTN"
+				(path "/794055b5-0f32-485f-b098-05722541fd08"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "39310020:39310020")
+		(at 119.38 160.02 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1624b5c4-a7ef-4c8c-8934-19f7c07c9d13")
+		(property "Reference" "J11"
+			(at 105.41 160.0199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "39310020"
+			(at 105.41 162.5599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Mis_Huellas:CONN_SD-5566-002_02_MOL"
+			(at 119.38 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://snapeda.s3.amazonaws.com/datasheets/molexdatasheets06282021/5566+part+1.pdf"
+			(at 119.38 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DATASHEET_URL" "https://snapeda.s3.amazonaws.com/datasheets/molexdatasheets06282021/5566+part+1.pdf"
+			(at 119.38 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "DESCRIPTION" "Mini-Fit Jr. Vertical Header, 4.20mm Pitch, Dual Row, 2 Circuits, without Snap-in Plastic Peg PCB Lock, Tin, Natural"
+			(at 119.38 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "Molex"
+			(at 119.38 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MFR_NAME" "Molex"
+			(at 119.38 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MPN" "39310020"
+			(at 119.38 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/39310020/Molex/view-part/"
+			(at 119.38 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "21c6b359-1dcf-475d-8816-5c531c170589")
+		)
+		(pin "1"
+			(uuid "47974776-6fd6-42fd-8b32-caeffb0c824a")
+		)
+		(instances
+			(project ""
+				(path "/794055b5-0f32-485f-b098-05722541fd08"
+					(reference "J11")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -5880,7 +6417,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 60.452 116.84 90)
 			(effects
 				(font
@@ -5899,6 +6436,24 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 62.23 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/YAGEO-RT0805DRD07100KL/C327042"
+			(at 62.23 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C327042"
 			(at 62.23 116.84 0)
 			(effects
 				(font
@@ -6310,6 +6865,24 @@
 				(hide yes)
 			)
 		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/YAGEO-RC0805FR071KL/C95781"
+			(at 29.21 105.41 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C95781"
+			(at 29.21 105.41 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "c289fd7b-c518-4ee0-bada-42e5549ce3dd")
 		)
@@ -6351,7 +6924,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 132.08 103.378 90)
 			(effects
 				(font
@@ -6371,6 +6944,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 132.08 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/YAGEO-AC0805FR0747KL/C144558"
+			(at 132.08 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C144558"
+			(at 132.08 101.6 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6421,7 +7012,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 137.922 110.49 90)
 			(effects
 				(font
@@ -6440,6 +7031,24 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 139.7 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/YAGEO-RT0805DRD07100KL/C327042"
+			(at 139.7 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C327042"
 			(at 139.7 110.49 0)
 			(effects
 				(font
@@ -6491,7 +7100,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 117.602 172.72 90)
 			(effects
 				(font
@@ -6518,6 +7127,24 @@
 				(hide yes)
 			)
 		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/YAGEO-AC1206FR071K5L/C229395"
+			(at 119.38 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C229395"
+			(at 119.38 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "f12e7666-d484-4d7c-8c1f-38d73294025e")
 		)
@@ -6528,6 +7155,138 @@
 			(project "Precarga UTN"
 				(path "/794055b5-0f32-485f-b098-05722541fd08"
 					(reference "R58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "39310020:39310020")
+		(at 63.5 92.71 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "361636dd-4bda-469a-9e02-6b33cc3f1fe5")
+		(property "Reference" "J7"
+			(at 49.53 92.7099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "39310020"
+			(at 49.53 95.2499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Mis_Huellas:CONN_SD-5566-002_02_MOL"
+			(at 63.5 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://snapeda.s3.amazonaws.com/datasheets/molexdatasheets06282021/5566+part+1.pdf"
+			(at 63.5 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DATASHEET_URL" "https://snapeda.s3.amazonaws.com/datasheets/molexdatasheets06282021/5566+part+1.pdf"
+			(at 63.5 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "DESCRIPTION" "Mini-Fit Jr. Vertical Header, 4.20mm Pitch, Dual Row, 2 Circuits, without Snap-in Plastic Peg PCB Lock, Tin, Natural"
+			(at 63.5 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "Molex"
+			(at 63.5 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MFR_NAME" "Molex"
+			(at 63.5 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MPN" "39310020"
+			(at 63.5 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/39310020/Molex/view-part/"
+			(at 63.5 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e345e6b6-0068-4f6d-b457-d50306dd82b9")
+		)
+		(pin "1"
+			(uuid "d45e5be3-1a8d-476e-ab77-581382b8cc48")
+		)
+		(instances
+			(project "Precarga UTN"
+				(path "/794055b5-0f32-485f-b098-05722541fd08"
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -6559,7 +7318,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 232.41 129.032 90)
 			(effects
 				(font
@@ -6579,6 +7338,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 232.41 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/YAGEO-RC0805FR071KL/C95781"
+			(at 232.41 130.81 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C95781"
+			(at 232.41 130.81 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6726,92 +7503,6 @@
 			(project "Precarga UTN"
 				(path "/794055b5-0f32-485f-b098-05722541fd08"
 					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 228.6 119.38 90)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "408d6b35-3504-48d3-a397-f9f0bd079dfb")
-		(property "Reference" "Rprecharge1"
-			(at 228.6 123.698 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "470"
-			(at 228.6 121.666 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Mis_Huellas:HS25 470R F"
-			(at 228.6 117.602 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 228.6 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 228.6 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PaginaProveedor" "https://www.digikey.com/es/products/detail/ohmite/HS25-470R-F/5307744"
-			(at 228.6 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "JLCPart" "HS25 470R F"
-			(at 228.6 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "f60819f7-8533-483b-a6bd-27276ab9f3a4")
-		)
-		(pin "1"
-			(uuid "35e8c984-77c5-4950-8802-2cb0a1d67d74")
-		)
-		(instances
-			(project ""
-				(path "/794055b5-0f32-485f-b098-05722541fd08"
-					(reference "Rprecharge1")
 					(unit 1)
 				)
 			)
@@ -6983,73 +7674,6 @@
 			(project "Precarga UTN"
 				(path "/794055b5-0f32-485f-b098-05722541fd08"
 					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 104.14 99.06 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "492978c4-bc4d-412b-aedb-2b52fcf54f4f")
-		(property "Reference" "J9"
-			(at 104.775 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 104.775 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 104.14 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 104.14 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 104.14 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d816663f-98c3-4dfc-9697-000921cdfa90")
-		)
-		(pin "2"
-			(uuid "db3e54ac-de71-4069-b789-af7bf4683c95")
-		)
-		(instances
-			(project "Precarga UTN"
-				(path "/794055b5-0f32-485f-b098-05722541fd08"
-					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -7298,7 +7922,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 137.922 171.45 90)
 			(effects
 				(font
@@ -7317,6 +7941,24 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 139.7 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/YAGEO-RT0805DRD07100KL/C327042"
+			(at 139.7 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C327042"
 			(at 139.7 171.45 0)
 			(effects
 				(font
@@ -7502,7 +8144,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 148.082 87.63 90)
 			(effects
 				(font
@@ -7521,6 +8163,24 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 149.86 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/SEI_Stackpole_Elec-RNCP0805FTD10K0/C2441435"
+			(at 149.86 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C2441435"
 			(at 149.86 87.63 0)
 			(effects
 				(font
@@ -7572,7 +8232,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 117.602 111.76 90)
 			(effects
 				(font
@@ -7591,6 +8251,24 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 119.38 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/YAGEO-AC1206FR071K5L/C229395"
+			(at 119.38 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C229395"
 			(at 119.38 111.76 0)
 			(effects
 				(font
@@ -7821,141 +8499,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 59.69 148.59 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "79d7bc3f-119d-4ae3-9f07-bae0546057ba")
-		(property "Reference" "J8"
-			(at 60.325 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 60.325 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 59.69 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 59.69 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 59.69 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8d0d6901-d0f9-4e26-b031-17acbde4e696")
-		)
-		(pin "2"
-			(uuid "793dd013-1a0d-4608-96b8-d3887520aa89")
-		)
-		(instances
-			(project "Precarga UTN"
-				(path "/794055b5-0f32-485f-b098-05722541fd08"
-					(reference "J8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 41.91 43.18 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "7a3cceca-97f8-48ce-abf6-fdec787491ac")
-		(property "Reference" "R38"
-			(at 41.91 46.482 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 41.91 49.022 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 41.91 44.958 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 41.91 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 41.91 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a5663a62-1afa-4546-b69a-0ccf31896d73")
-		)
-		(pin "2"
-			(uuid "93faec58-0be1-499d-98e4-86ea1fae89f4")
-		)
-		(instances
-			(project ""
-				(path "/794055b5-0f32-485f-b098-05722541fd08"
-					(reference "R38")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 165.1 168.91 0)
 		(unit 1)
@@ -7983,7 +8526,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 166.0652 172.72 0)
 			(effects
 				(font
@@ -8002,6 +8545,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 165.1 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/YAGEO-CC0805KRX7R9BB104/C49678"
+			(at 165.1 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C49678"
 			(at 165.1 168.91 0)
 			(effects
 				(font
@@ -8292,73 +8853,6 @@
 			(project "Precarga UTN"
 				(path "/794055b5-0f32-485f-b098-05722541fd08"
 					(reference "U13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 59.69 95.25 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "831f0c21-60b7-4739-af60-0c92c18843fb")
-		(property "Reference" "J7"
-			(at 60.325 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 60.325 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 59.69 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 59.69 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 59.69 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "05118e06-6840-410f-9792-d85d77e60417")
-		)
-		(pin "2"
-			(uuid "839530e1-8413-4e7c-a209-3fa247e5c482")
-		)
-		(instances
-			(project ""
-				(path "/794055b5-0f32-485f-b098-05722541fd08"
-					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -8736,7 +9230,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 60.452 170.18 90)
 			(effects
 				(font
@@ -8755,6 +9249,24 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 62.23 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/YAGEO-RT0805DRD07100KL/C327042"
+			(at 62.23 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C327042"
 			(at 62.23 170.18 0)
 			(effects
 				(font
@@ -8909,67 +9421,70 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 104.14 160.02 0)
+		(lib_id "2026-11-12_19-43-52:HSA25470RJ")
+		(at 222.25 119.38 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9bcc8e96-7213-4a3f-899b-71e1eae7ce9b")
-		(property "Reference" "J10"
-			(at 104.775 154.94 0)
+		(fields_autoplaced yes)
+		(uuid "9d8945e8-3c3a-4d7f-b01a-611aa8f7abd2")
+		(property "Reference" "R59"
+			(at 228.6 113.03 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 104.775 157.48 0)
+		(property "Value" "HSA25470RJ"
+			(at 228.6 115.57 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 104.14 160.02 0)
+		(property "Footprint" "Mis_Huellas:RES_HSA25_TYCO_TYC"
+			(at 222.25 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773035&DocType=Data+Sheet&DocLang=English&PartCntxt=4-1625971-9&DocFormat=pdf"
+			(at 222.25 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 222.25 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
-		)
-		(property "Datasheet" "~"
-			(at 104.14 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 104.14 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "cf6d609a-ae30-4519-8ff9-87e92457f636")
 		)
 		(pin "2"
-			(uuid "06406eba-6672-4d1d-9434-5a531aeecb07")
+			(uuid "e330478e-fd34-4e44-8532-4a247b2f5e98")
+		)
+		(pin "1"
+			(uuid "4a66fe23-426c-41f0-a291-e00ffd80033f")
 		)
 		(instances
-			(project "Precarga UTN"
+			(project ""
 				(path "/794055b5-0f32-485f-b098-05722541fd08"
-					(reference "J10")
+					(reference "R59")
 					(unit 1)
 				)
 			)
@@ -9028,6 +9543,24 @@
 				(hide yes)
 			)
 		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/YAGEO-RC0805FR071KL/C95781"
+			(at 57.15 110.49 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C95781"
+			(at 57.15 110.49 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a1053f6d-8714-47cd-adc4-e0378309fa05")
 		)
@@ -9069,7 +9602,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 132.08 164.338 90)
 			(effects
 				(font
@@ -9089,6 +9622,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 132.08 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/YAGEO-AC0805FR0747KL/C144558"
+			(at 132.08 162.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C144558"
+			(at 132.08 162.56 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9267,7 +9818,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 260.35 134.112 90)
 			(effects
 				(font
@@ -9287,6 +9838,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 260.35 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/YAGEO-RC0805FR071KL/C95781"
+			(at 260.35 135.89 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C95781"
+			(at 260.35 135.89 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9402,7 +9971,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 148.082 148.59 90)
 			(effects
 				(font
@@ -9421,6 +9990,24 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 149.86 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/SEI_Stackpole_Elec-RNCP0805FTD10K0/C2441435"
+			(at 149.86 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C2441435"
 			(at 149.86 148.59 0)
 			(effects
 				(font
@@ -9469,7 +10056,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 263.652 142.24 90)
 			(effects
 				(font
@@ -9488,6 +10075,24 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 265.43 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/YAGEO-RT0805DRD07100KL/C327042"
+			(at 265.43 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C327042"
 			(at 265.43 142.24 0)
 			(effects
 				(font
@@ -10051,7 +10656,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 166.0652 111.76 0)
 			(effects
 				(font
@@ -10070,6 +10675,24 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 165.1 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/YAGEO-CC0805KRX7R9BB104/C49678"
+			(at 165.1 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C49678"
 			(at 165.1 107.95 0)
 			(effects
 				(font
@@ -10365,6 +10988,138 @@
 		)
 	)
 	(symbol
+		(lib_id "39310020:39310020")
+		(at 116.84 99.06 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d4e99e37-95a8-40ea-b897-36d3dbc06101")
+		(property "Reference" "J9"
+			(at 102.87 99.0599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "39310020"
+			(at 102.87 101.5999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Mis_Huellas:CONN_SD-5566-002_02_MOL"
+			(at 116.84 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://snapeda.s3.amazonaws.com/datasheets/molexdatasheets06282021/5566+part+1.pdf"
+			(at 116.84 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 116.84 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DATASHEET_URL" "https://snapeda.s3.amazonaws.com/datasheets/molexdatasheets06282021/5566+part+1.pdf"
+			(at 116.84 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "DESCRIPTION" "Mini-Fit Jr. Vertical Header, 4.20mm Pitch, Dual Row, 2 Circuits, without Snap-in Plastic Peg PCB Lock, Tin, Natural"
+			(at 116.84 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "Molex"
+			(at 116.84 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MFR_NAME" "Molex"
+			(at 116.84 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MPN" "39310020"
+			(at 116.84 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/39310020/Molex/view-part/"
+			(at 116.84 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "20104d03-5ac8-4d29-988d-aa73f0a860d0")
+		)
+		(pin "1"
+			(uuid "e37d71cb-4aed-4d3f-8dba-a547a301ca99")
+		)
+		(instances
+			(project ""
+				(path "/794055b5-0f32-485f-b098-05722541fd08"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+1V0")
 		(at 256.54 129.54 0)
 		(unit 1)
@@ -10475,6 +11230,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 29.21 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/YAGEO-RC0805FR071KL/C95781"
+			(at 29.21 158.75 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C95781"
+			(at 29.21 158.75 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10640,6 +11413,138 @@
 		)
 	)
 	(symbol
+		(lib_id "39310020:39310020")
+		(at 60.96 146.05 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e34a180a-2fbe-40e7-89e3-464cbf7cdcaf")
+		(property "Reference" "J8"
+			(at 46.99 146.0499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "39310020"
+			(at 46.99 148.5899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Mis_Huellas:CONN_SD-5566-002_02_MOL"
+			(at 60.96 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://snapeda.s3.amazonaws.com/datasheets/molexdatasheets06282021/5566+part+1.pdf"
+			(at 60.96 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DATASHEET_URL" "https://snapeda.s3.amazonaws.com/datasheets/molexdatasheets06282021/5566+part+1.pdf"
+			(at 60.96 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "DESCRIPTION" "Mini-Fit Jr. Vertical Header, 4.20mm Pitch, Dual Row, 2 Circuits, without Snap-in Plastic Peg PCB Lock, Tin, Natural"
+			(at 60.96 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "Molex"
+			(at 60.96 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MFR_NAME" "Molex"
+			(at 60.96 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MPN" "39310020"
+			(at 60.96 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/39310020/Molex/view-part/"
+			(at 60.96 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "093fb729-2c88-4e06-82fc-99c06c3bff5b")
+		)
+		(pin "1"
+			(uuid "ca84927a-42e2-4e05-a27e-75db57daed36")
+		)
+		(instances
+			(project "Precarga UTN"
+				(path "/794055b5-0f32-485f-b098-05722541fd08"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+1V0")
 		(at 219.71 25.4 90)
 		(unit 1)
@@ -10750,6 +11655,24 @@
 		)
 		(property "Description" "Resistor"
 			(at 57.15 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PaginaProveedor" "https://jlcpcb.com/partdetail/YAGEO-RC0805FR071KL/C95781"
+			(at 57.15 163.83 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPart" "C95781"
+			(at 57.15 163.83 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10909,6 +11832,138 @@
 			(project "Precarga UTN"
 				(path "/794055b5-0f32-485f-b098-05722541fd08"
 					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "39310020:39310020")
+		(at 58.42 66.04 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ede3d943-9865-47d6-8aac-dd9ea4dfdca1")
+		(property "Reference" "J10"
+			(at 44.45 66.0399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "39310020"
+			(at 44.45 68.5799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Mis_Huellas:CONN_SD-5566-002_02_MOL"
+			(at 58.42 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://snapeda.s3.amazonaws.com/datasheets/molexdatasheets06282021/5566+part+1.pdf"
+			(at 58.42 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DATASHEET_URL" "https://snapeda.s3.amazonaws.com/datasheets/molexdatasheets06282021/5566+part+1.pdf"
+			(at 58.42 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "DESCRIPTION" "Mini-Fit Jr. Vertical Header, 4.20mm Pitch, Dual Row, 2 Circuits, without Snap-in Plastic Peg PCB Lock, Tin, Natural"
+			(at 58.42 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "Molex"
+			(at 58.42 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MFR_NAME" "Molex"
+			(at 58.42 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MPN" "39310020"
+			(at 58.42 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/39310020/Molex/view-part/"
+			(at 58.42 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "6afab14d-c2c1-4052-a6cc-7f2d3670934c")
+		)
+		(pin "1"
+			(uuid "5d588edb-8d27-412e-a3f1-c07e16a0869c")
+		)
+		(instances
+			(project "Precarga UTN"
+				(path "/794055b5-0f32-485f-b098-05722541fd08"
+					(reference "J10")
 					(unit 1)
 				)
 			)

@@ -3160,16 +3160,6 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 95.25) (xy 219.71 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4cf219ed-e7c7-427b-bd94-c0e8faf5ff63")
-	)
-	(wire
-		(pts
 			(xy 162.56 97.79) (xy 166.37 97.79)
 		)
 		(stroke
@@ -3197,6 +3187,16 @@
 			(type default)
 		)
 		(uuid "50c1320d-8fa0-4d1d-b042-dcfb35439752")
+	)
+	(wire
+		(pts
+			(xy 215.9 105.41) (xy 219.71 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51a51069-311c-49c1-be74-7e72b5ed439d")
 	)
 	(wire
 		(pts
@@ -3670,16 +3670,6 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 92.71) (xy 219.71 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b713d1f4-2593-4bd4-9cd9-b3f75301bdaf")
-	)
-	(wire
-		(pts
 			(xy 186.69 45.72) (xy 189.23 45.72)
 		)
 		(stroke
@@ -3707,6 +3697,16 @@
 			(type default)
 		)
 		(uuid "be63f613-6564-42cd-889e-7317ad562597")
+	)
+	(wire
+		(pts
+			(xy 215.9 102.87) (xy 219.71 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c49c52b2-2ba2-4f5f-9a07-19a4d9479e78")
 	)
 	(wire
 		(pts
@@ -4050,7 +4050,7 @@
 	)
 	(global_label "AIR+"
 		(shape input)
-		(at 215.9 92.71 180)
+		(at 215.9 105.41 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4058,9 +4058,9 @@
 			)
 			(justify right)
 		)
-		(uuid "110c88a4-7688-4a97-81fe-0ea32c608d08")
+		(uuid "34c540d9-8b53-47d0-8bbd-39c355e84594")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 208.379 92.71 0)
+			(at 208.379 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4356,28 +4356,6 @@
 			)
 		)
 	)
-	(global_label "AIR-"
-		(shape input)
-		(at 215.9 95.25 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9323dab9-9d09-41cb-af8b-ba6de0775d32")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 208.379 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "AUX-AIR+"
 		(shape input)
 		(at 359.41 114.3 0)
@@ -4457,6 +4435,28 @@
 		(uuid "a4e99923-29f8-424d-baca-9fc48e4fd9f1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 208.8025 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "AIR-"
+		(shape input)
+		(at 215.9 102.87 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b10f6e4d-9f51-403d-b002-35335fcaa81c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.379 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
