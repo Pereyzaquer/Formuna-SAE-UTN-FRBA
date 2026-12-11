@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "8.0")
 	(uuid "dbd8edf6-98c9-4674-b177-8db861721fd6")
-	(paper "A4")
+	(paper "A3")
 	(lib_symbols
 		(symbol "NUCLEO-H753ZI(2):NUCLEO-H753ZI"
 			(pin_names
@@ -9029,4 +9029,17 @@
 			(page "1")
 		)
 	)
+
+	(wire (pts (xy 227.33 95.25) (xy 227.33 92.71)) (stroke (width 0) (type default)) (uuid "298e1859-bf37-4374-a221-08d1784c0ac7"))
+	(global_label "PPS1_FAULT_N" (shape passive) (at 227.33 92.71 90) (effects (font (size 0.9 0.9)) (justify left)) (uuid "eeddc2df-5421-46ed-a75a-142d968cb2d8") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 227.33 92.71 0) (effects (font (size 1 1)) (hide yes))))
+	(wire (pts (xy 229.87 95.25) (xy 229.87 92.71)) (stroke (width 0) (type default)) (uuid "acd517af-aa0b-45dc-8c9c-95a6d24afea2"))
+	(global_label "PPS2_FAULT_N" (shape passive) (at 229.87 92.71 90) (effects (font (size 0.9 0.9)) (justify left)) (uuid "7db13e71-667a-4160-8cfe-52276b206a8c") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 229.87 92.71 0) (effects (font (size 1 1)) (hide yes))))
+	(wire (pts (xy 232.41 95.25) (xy 232.41 92.71)) (stroke (width 0) (type default)) (uuid "3dba227b-ce56-4d5d-b4f4-e358301e462b"))
+	(global_label "BSE_FAULT_N" (shape passive) (at 232.41 92.71 90) (effects (font (size 0.9 0.9)) (justify left)) (uuid "a350917d-eb26-489a-bc32-bf70e6b03925") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 232.41 92.71 0) (effects (font (size 1 1)) (hide yes))))
+	(wire (pts (xy 157.48 35.56) (xy 157.48 33.02)) (stroke (width 0) (type default)) (uuid "c1e5901f-6a8d-4caa-80af-631c64aa2f5e"))
+	(global_label "MCU_3V3" (shape passive) (at 157.48 33.02 90) (effects (font (size 0.9 0.9)) (justify left)) (uuid "309716d5-262c-4f76-8aaf-eb7f546e1dda") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 157.48 33.02 0) (effects (font (size 1 1)) (hide yes))))
+	(wire (pts (xy 259.08 35.56) (xy 259.08 33.02)) (stroke (width 0) (type default)) (uuid "e2a7804e-69a0-4480-a7da-010d85932bb5"))
+	(global_label "GND" (shape passive) (at 259.08 33.02 90) (effects (font (size 0.9 0.9)) (justify left)) (uuid "2d0af1f0-60dd-4fda-92a5-3d494c639d31") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 259.08 33.02 0) (effects (font (size 1 1)) (hide yes))))
+	(sheet (at 17.78 200.66) (size 60.96 20.32) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0000)) (uuid "48ea08ed-b911-4616-a78b-fc065c40fcc1") (property "Sheetname" "Power supplies" (at 17.78 199.96 0) (effects (font (size 1.27 1.27)) (justify left bottom))) (property "Sheetfile" "power_supplies.kicad_sch" (at 17.78 221.68 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "ECU_FSAE" (path "/dbd8edf6-98c9-4674-b177-8db861721fd6" (page "6")))))
+	(sheet (at 93.98 200.66) (size 60.96 20.32) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0000)) (uuid "f9dc1d44-1bd4-4794-8f98-dce596bd5503") (property "Sheetname" "Sensor protection" (at 93.98 199.96 0) (effects (font (size 1.27 1.27)) (justify left bottom))) (property "Sheetfile" "sensor_protection.kicad_sch" (at 93.98 221.68 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "ECU_FSAE" (path "/dbd8edf6-98c9-4674-b177-8db861721fd6" (page "7")))))
 )
