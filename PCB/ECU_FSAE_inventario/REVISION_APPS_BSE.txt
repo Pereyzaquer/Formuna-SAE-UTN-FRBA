@@ -1,0 +1,18 @@
+REVISION PRELIMINAR - NO FABRICAR / NO HABILITAR TRACCION
+- Se conservan J1/J2 y el acondicionamiento original (220k/270k, TLV9001, 1k/10nF). 5 V => 2.755 V nominal antes de tolerancias.
+- Tres ramas LV con fusibles, diodo contra inversion, SMF18A, regulador 5 V y fusible/TVS en salida; 3.3 V AFE separado de la salida del sensor. GND comun, no aislamiento galvanico.
+- J501 Micro-Fit del inventario: asignar footprint exacto (no se inventa una huella). Si ya hay entrada LV general, conectar LV_BAT+ a esa entrada y eliminar J501 tras revision. Conectores no estancos: resolver gabinete IP67.
+- Los TPS7B69 DCY son nuevos, no constan en inventario. Limite 150 mA no es capacidad garantizada termicamente; P=(Vin-Vout)*I. Para 16.8 V y 100 mA: 1.18 W en LDO 5 V. Verificar corriente, temperatura, cobre, derating y transitorios; cambiar a buck si hace falta. Capacitores: comprobar C efectiva bajo polarizacion.
+- Fusibles 250mA/125mA son candidatos, no seleccion final. El limite de corriente del LDO puede impedir apertura del fusible: verificar curvas, selectividad, fallas sostenidas, proteccion del cable y capacidad de corte. SMF18A: VRWM18 V, seleccionado provisionalmente para LV de hasta 16.8 V; comprobar tension de clamp, energia y regulador. SMF6.0A no protege contra toda sobretension ni OVP DC; seleccionar con maximo absoluto del sensor y del LDO. PESD3V3S1UB es ESD, no OVP DC; verificar corriente de fuga a 3.3 V + tolerancia, o sustituir por dispositivo con VRWM adecuado.
+- Clamps BAT54WS son propuesta temporal, no el integrado solicitado al otro miembro. Verificar Vf con corriente/temperatura, fuga, maximos ADC y capacidad de absorcion del rail MCU_3V3; no conectar a un rail sin capacidad de absorcion ni asumir proteccion con MCU apagada. Requiere ensayo ESD, pico negativo/positivo, inyeccion y backpower. Sustituir por circuito del equipo cuando se reciba.
+- TLV1702AQDGKRQ1: dos salidas open collector unidas, pull-up a 3.3 V MCU. Bajo fuera de ventana. Ventana nominal ejemplo: 0.300..2.481 V ADC (~0.544..4.50 V sensor). No es especificacion del sensor; si 0..5 V es valido se producirian falsos fallos. Definir umbrales/calibracion, tolerancias, histeresis y respuesta antes de habilitar. Verificar perdida de rail AFE, circuito abierto, cortos, saturacion y secuencia de encendido; comparador no sustituye diagnostico de plausibilidad ni BSPD.
+- GPIO PF12/13/14 propuestos con EXTI12/13/14 (vector compartido EXTI15_10); confirmar mapeo NUCLEO/pinout y conflictos con otros perifericos. Firmware debe leer nivel al arrancar, diagnosticar fallas y enclavar estado seguro.
+- Se esperan avisos ERC de power_in sin power_out en nodos tras fusible/diodo y en GND/MCU_3V3; agregar PWR_FLAG solo tras verificar la fuente real. No se modifica PCB, ni shutdown circuit, BSPD o alimentacion general de NUCLEO. Ejecutar ERC, revisar esquematico visualmente, netlist, footprint/pad, y F8. No se ejecuto KiCad ERC en el entorno generador.
+Fuentes: https://www.ti.com/lit/ds/symlink/tps7b69-q1.pdf ; https://www.ti.com/product/TLV1702-Q1 ; https://www.st.com/resource/en/datasheet/stm32h753ai.pdf ; https://jlcpcb.com/parts/basic_parts
+
+Asignaciones:
+PPS1_FAULT_N: PF12 / CN12_59
+PPS2_FAULT_N: PF13 / CN12_57
+BSE_FAULT_N: PF14 / CN12_50
+MCU_3V3: 3V3 / CN11_16
+GND: GND_CN11 / CN11_19
