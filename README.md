@@ -24,8 +24,8 @@ Simulaciones del circuito en la carpeta `LTSpice/`:
 
 | Archivo | Descripción |
 |---|---|
-| `APPS-NormalV4.asc` | Funcionamiento normal de los dos canales, con comparadores para detectar señal fuera de rango |
-| `APPS-DesconexionesV2.asc` | Desconexión del sensor y sobretensiones en el canal 1 |
+| `APPS-NormalV6.asc` | Funcionamiento normal de los dos canales, con comparadores para detectar señal fuera de rango |
+| `APPS-DesconexionesV3.asc` | Desconexión del sensor y sobretensiones en el canal 1 |
 | `APPS-Errores.asc` | Simulacion de posibles errores |
 
 ![Circuito](./assets/LTSpice.png)
@@ -46,12 +46,12 @@ Vistas en 3D de la placa.
 
 ## Componentes principales
 
-- **MCP6547 / MCP6546**: comparadores usados para detectar señal fuera de rango.
-- **MCP6002**: amplificador operacional doble.
-- **SBAT54SLT1G**: diodo Schottky.
+- **MCP6001**: amplificador operacional.
+- **SMF3.3**: diodo TVS de protección.
 - **SMBJ6.5A**: diodo TVS de protección.
 - **0467.250NR**: fusible.
-- **68001-402HLF / 68001-406HLF**: conectores tipo header.
+- **68001-406HLF**: conectores tipo header.
+- **367831201-MX120G**: conector sellado tipo header.
 
 Los footprints, símbolos y modelos 3D de cada uno están en `Footprints/`, y sus hojas de datos en `Datasheets/`.
 

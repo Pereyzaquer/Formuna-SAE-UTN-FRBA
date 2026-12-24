@@ -1,0 +1,66 @@
+(Japanese_coding: sjis)
+(function "ECS_800391"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2025-07-03-16:54:34)
+    (utime 2025-07-03-16:59:43)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+    )
+    (property "symbolName" "SMF3_3")
+)
+
+
+(pinAssign "ECS_800391"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2025-07-03-16:54:34)
+    (utime 2025-07-03-16:59:43)
+    (interface
+        (port "1" (symbPinId 1) (portName "K") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "A") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_800391")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "SMF3_3")
+)
+
+
+(part "SMF3_3"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2025-07-03-16:54:34)
+    (utime 2025-07-03-16:59:43)
+    (packageRef "SMF3_3")
+    (pinAssignRef "ECS_800391")
+    (interface
+        (port "1" (symbPinId 1) (portName "K") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "A") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "NO")
+    (property "refDesPrefix" "D")
+    (property "description" "Ultra Low Voltage TVS Diode, 200 W, SOD-123FL, UL94 V-0, UL 497B")
+    (property "Mouser_Part_Number" "576-SMF3.3")
+    (property "Mouser_Price/Stock" "https://www.mouser.co.uk/ProductDetail/Littelfuse/SMF3.3?qs=5LChGqRbrjutbyo%2F8EojOg%3D%3D")
+    (property "Manufacturer_Name" "LITTELFUSE")
+    (property "Manufacturer_Part_Number" "SMF3.3")
+    (property "Datasheet_Link" "")
+    (property "compAreaTopHeight" 1.08)
+)
+
+
