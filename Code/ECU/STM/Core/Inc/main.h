@@ -57,6 +57,22 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define LED_Pin GPIO_PIN_13
+#define LED_GPIO_Port GPIOC
+#define SDC_OUT_Pin GPIO_PIN_11
+#define SDC_OUT_GPIO_Port GPIOB
+#define SDC_IN_Pin GPIO_PIN_12
+#define SDC_IN_GPIO_Port GPIOB
+#define SDC_IN_EXTI_IRQn EXTI15_10_IRQn
+#define APPS1_OK_Pin GPIO_PIN_13
+#define APPS1_OK_GPIO_Port GPIOB
+#define APPS1_OK_EXTI_IRQn EXTI15_10_IRQn
+#define APPS2_OK_Pin GPIO_PIN_14
+#define APPS2_OK_GPIO_Port GPIOB
+#define APPS2_OK_EXTI_IRQn EXTI15_10_IRQn
+#define BSE_OK_Pin GPIO_PIN_15
+#define BSE_OK_GPIO_Port GPIOB
+#define BSE_OK_EXTI_IRQn EXTI15_10_IRQn
 
 /* USER CODE BEGIN Private defines */
 
