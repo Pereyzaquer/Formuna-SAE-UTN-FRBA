@@ -472,6 +472,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -492,7 +493,7 @@
   },
   "meta": {
     "filename": "ECU_FSAE.kicad_pro",
-    "version": 1
+    "version": 3
   },
   "net_settings": {
     "classes": [
@@ -507,18 +508,20 @@
         "microvia_drill": 0.1,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
+        "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
       }
     ],
     "meta": {
-      "version": 3
+      "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -648,7 +651,7 @@
         "uuid": "dbd8edf6-98c9-4674-b177-8db861721fd6"
       }
     ],
-    "used_designators": "D512-517,#PWR1-5,#PWR7-8,#PWR12,#PWR14,#PWR17-21,#PWR23-55,F511-513,U1,U7,J1-3,J6,J101-103,J501",
+    "used_designators": "#PWR1-5,#PWR7-8,#PWR12,#PWR14,#PWR17-21,#PWR23-55,D512-517,F511-513,J1-3,J6,J101-103,J501,U1,U7",
     "variants": []
   },
   "sheets": [
@@ -671,14 +674,6 @@
     [
       "5debcda1-5626-4646-8c51-accf39412552",
       "telemetria"
-    ],
-    [
-      "48ea08ed-b911-4616-a78b-fc065c40fcc1",
-      "Power supplies"
-    ],
-    [
-      "f9dc1d44-1bd4-4794-8f98-dce596bd5503",
-      "Sensor protection"
     ]
   ],
   "text_variables": {},

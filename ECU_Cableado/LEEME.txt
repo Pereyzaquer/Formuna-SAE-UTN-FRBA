@@ -1,0 +1,24 @@
+ECU FSAE: cableado directo de bloques funcionales (5 hojas).
+Base: Reorganizacion_ECU_FSAE_5_hojas.zip aplicada.
+Extraer en la raiz del repositorio (se crea el directorio ECU_Cableado aislado).
+Cerrar KiCad y ejecutar desde la raiz:
+  python ECU_Cableado/aplicar_cableado_ecu.py --repo . --check
+  python ECU_Cableado/aplicar_cableado_ecu.py --repo . --apply
+Se validan hashes, se respalda y se reemplazan 4 esquematicos.
+No se cambia PCB, librerias, .pro ni se agregan/eliminan componentes.
+
+Telemetria: tres canales completos; fusible, diodo, TVS, fuentes, desacoples,
+AFE, clamps, divisores y comparador conectados por cables; LV y MCU_3V3 comunes
+cableados entre los canales. Las 5 V independientes llegan al conector
+por cable desde la hoja principal.
+CAN: dos fuentes, bypass, transceptores y terminaciones, todo cableado.
+NUCLEO y Raspberry Pi: ACT4533B cableado con toda su red de componentes.
+LoRa: regulador, EN, capacitores unidos fisicamente.
+Se conservan simbolos de GND, puertos jerarquicos y etiquetas locales
+solo para las interfaces de bloques separados y señales pendientes.
+En las cinco hojas activas: etiquetas globales de 7 a 0, locales de 255 a 21.
+Se mantienen los componentes, valores, footprints y DNP.
+Verificacion netlist: 165 componentes, 279 redes; conjuntos de pines identicos.
+ERC: anterior 199 errores / 173 advertencias; nuevo 199 errores / 64 advertencias.
+Los pendientes preexistentes (p. ej. CAN externo, BZ1 y TFT) no se reconectaron
+arbitrariamente; no fabricar hasta completar y validar el esquematico.

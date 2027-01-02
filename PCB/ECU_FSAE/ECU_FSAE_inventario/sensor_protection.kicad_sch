@@ -1,18 +1,24 @@
 (kicad_sch
-	(version 20231120)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(uuid "97af1b39-20c8-4045-ae40-9ff257ecf679")
 	(paper "A3")
 	(lib_symbols
 		(symbol "ECU_SensorSafety:C"
 			(pin_names
-				(offset 0.5) hide)
+				(offset 0.5)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "C"
 				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1 1)
@@ -21,6 +27,8 @@
 			)
 			(property "Value" "C"
 				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1 1)
@@ -29,44 +37,38 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1 1)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1 1)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -2.54 -0.76) (xy 2.54 -0.76)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(polyline
 					(pts
 						(xy -2.54 0.76) (xy 2.54 0.76)
@@ -81,7 +83,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -0.76) (xy 0 -2.54)
+						(xy -2.54 -0.76) (xy 2.54 -0.76)
 					)
 					(stroke
 						(width 0.254)
@@ -94,6 +96,18 @@
 				(polyline
 					(pts
 						(xy 0 2.54) (xy 0 0.76)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.76) (xy 0 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -142,15 +156,22 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "ECU_SensorSafety:R_V"
 			(pin_names
-				(offset 0.5) hide)
+				(offset 0.5)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "R"
 				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1 1)
@@ -159,6 +180,8 @@
 			)
 			(property "Value" "R_V"
 				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1 1)
@@ -167,29 +190,35 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1 1)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1 1)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "R_V_0_1"
@@ -243,15 +272,22 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "ECU_SensorSafety:Schottky_V"
 			(pin_names
-				(offset 0.5) hide)
+				(offset 0.5)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
 				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1 1)
@@ -260,6 +296,8 @@
 			)
 			(property "Value" "Schottky_V"
 				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1 1)
@@ -268,56 +306,38 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1 1)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1 1)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "Schottky_V_0_1"
-				(polyline
-					(pts
-						(xy 0 -1.7) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 0.9)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(polyline
 					(pts
 						(xy -2 0.9) (xy -2 0.3) (xy -1.5 0.3)
@@ -345,6 +365,30 @@
 				(polyline
 					(pts
 						(xy -1.7 -1.7) (xy 1.7 -1.7) (xy 0 0.9) (xy -1.7 -1.7)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 0.9)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.7) (xy 0 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -393,6 +437,7 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "ECU_SensorSafety:TLV1702_DGK"
 			(pin_names
@@ -401,8 +446,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
 				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1 1)
@@ -411,6 +460,8 @@
 			)
 			(property "Value" "TLV1702_DGK"
 				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1 1)
@@ -419,29 +470,35 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1 1)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1 1)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "TLV1702_DGK_0_1"
@@ -603,7 +660,74 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
+	)
+	(text "Comparadores activos con MCU encendida. Verificar secuencia de encendido, fallas de alimentacion y saturacion AFE."
+		(exclude_from_sim no)
+		(at 18 278 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "8e14e285-e6c5-4354-9f8e-7bd67eae04f1")
+	)
+	(text "APPS2 — salida activa baja / EXTI flanco descendente"
+		(exclude_from_sim no)
+		(at 18 109 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "ab6fc3b6-b009-486b-a335-60c09fc121b9")
+	)
+	(text "Clamps Schottky posteriores a R403/R406/R409. Umbrales de ejemplo; ajustar con curvas de sensores."
+		(exclude_from_sim no)
+		(at 17.78 27.05 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "d2baeb0c-fd79-4f58-9e46-2ac18f04b22c")
+	)
+	(text "APPS1 — salida activa baja / EXTI flanco descendente"
+		(exclude_from_sim no)
+		(at 18 35 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "d52c5057-5548-4bd4-88f9-5ce832c5824e")
+	)
+	(text "BSE — salida activa baja / EXTI flanco descendente"
+		(exclude_from_sim no)
+		(at 18 183 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "f438a892-6e9d-4824-8440-98f66cd6eb80")
+	)
+	(text "PROTECCION ADC Y COMPARADORES DE VENTANA — PRELIMINAR"
+		(exclude_from_sim no)
+		(at 17.78 19.05 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "f6ae3637-6684-401a-9dc9-5c425efe1668")
 	)
 	(wire
 		(pts
@@ -1385,72 +1509,6 @@
 		)
 		(uuid "fb0f6f84-7f93-42a7-b436-c9df09317a1c")
 	)
-	(text "Comparadores activos con MCU encendida. Verificar secuencia de encendido, fallas de alimentacion y saturacion AFE."
-		(exclude_from_sim no)
-		(at 18 278 0)
-		(effects
-			(font
-				(size 1.2 1.2)
-			)
-			(justify left)
-		)
-		(uuid "8e14e285-e6c5-4354-9f8e-7bd67eae04f1")
-	)
-	(text "APPS2 — salida activa baja / EXTI flanco descendente"
-		(exclude_from_sim no)
-		(at 18 109 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left)
-		)
-		(uuid "ab6fc3b6-b009-486b-a335-60c09fc121b9")
-	)
-	(text "Clamps Schottky posteriores a R403/R406/R409. Umbrales de ejemplo; ajustar con curvas de sensores."
-		(exclude_from_sim no)
-		(at 18 20 0)
-		(effects
-			(font
-				(size 1.2 1.2)
-			)
-			(justify left)
-		)
-		(uuid "d2baeb0c-fd79-4f58-9e46-2ac18f04b22c")
-	)
-	(text "APPS1 — salida activa baja / EXTI flanco descendente"
-		(exclude_from_sim no)
-		(at 18 35 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left)
-		)
-		(uuid "d52c5057-5548-4bd4-88f9-5ce832c5824e")
-	)
-	(text "BSE — salida activa baja / EXTI flanco descendente"
-		(exclude_from_sim no)
-		(at 18 183 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left)
-		)
-		(uuid "f438a892-6e9d-4824-8440-98f66cd6eb80")
-	)
-	(text "PROTECCION ADC Y COMPARADORES DE VENTANA — PRELIMINAR"
-		(exclude_from_sim no)
-		(at 18 12 0)
-		(effects
-			(font
-				(size 1.8 1.8)
-			)
-			(justify left)
-		)
-		(uuid "f6ae3637-6684-401a-9dc9-5c425efe1668")
-	)
 	(global_label "PPS1_VHI"
 		(shape passive)
 		(at 197 73.24 0)
@@ -1463,11 +1521,13 @@
 		(uuid "0971a98a-20ad-461b-b34e-e2f350dd8029")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 197 73.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1483,11 +1543,13 @@
 		(uuid "09b54e6f-bb0e-4a33-8e47-ef4be8d25a28")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 365 195.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1503,11 +1565,13 @@
 		(uuid "0a64b1ab-e806-45f1-815c-6d63661d7893")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 261.76 68.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1523,11 +1587,13 @@
 		(uuid "0b2ed9f9-94c1-4b0b-bdde-8bbb94b4802a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 197 137.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1543,11 +1609,13 @@
 		(uuid "0c026521-5bca-4ceb-9cf5-1393704d8260")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 40 162.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1563,11 +1631,13 @@
 		(uuid "0f06a535-8c0a-426d-9b56-84de26df4e9f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 365 73.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1583,11 +1653,13 @@
 		(uuid "136a21a1-2977-46d1-a851-2ca735a617ac")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 94 73.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1603,11 +1675,13 @@
 		(uuid "14938de9-f594-4482-bab8-79d8120a0c1e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 277 47.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1623,11 +1697,13 @@
 		(uuid "1bc2b7b7-9316-4d79-b4c1-f92f54c0339a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 261.76 137.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1643,11 +1719,13 @@
 		(uuid "1c842724-441e-4190-ae43-00b07fa2701c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 40 63.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1663,11 +1741,13 @@
 		(uuid "1ca62917-59de-4a8b-8a30-09ae25643fc5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 94 221.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1683,11 +1763,13 @@
 		(uuid "1ed11226-4925-4a87-bc00-d12b3b936074")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 40 88.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1703,11 +1785,13 @@
 		(uuid "223e7f68-0236-48d9-93a6-19ab8125d5af")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 94 162.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1723,11 +1807,13 @@
 		(uuid "23166510-5aca-4505-9f95-d492be2bbaea")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 261.76 221.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1743,11 +1829,13 @@
 		(uuid "2427d10d-da82-4559-80b8-80c5da3a5e29")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 40 236.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1763,11 +1851,13 @@
 		(uuid "248c4778-7f5c-4095-bbe2-1bf1d199ca20")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 277 195.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1783,11 +1873,13 @@
 		(uuid "2576a748-2ce2-4f00-9459-28fba5fe4215")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 40 221.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1803,11 +1895,13 @@
 		(uuid "271b7213-943b-45b7-a73e-d054d6860616")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 145 137.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1823,11 +1917,13 @@
 		(uuid "2860d818-6850-4904-b643-26721dd9eb49")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 197 211.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1843,11 +1939,13 @@
 		(uuid "34dccb44-096a-4e49-8579-3c3e133cee03")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 365 121.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1863,11 +1961,13 @@
 		(uuid "3a7174d7-01a1-4a93-8626-249c5419f648")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 40 47.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1883,11 +1983,13 @@
 		(uuid "40272db0-0952-4de4-a74e-51c39d95fc4a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 197 47.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1903,11 +2005,13 @@
 		(uuid "40c464af-9b18-47f2-a4f1-c826d6039881")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 365 88.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1923,11 +2027,13 @@
 		(uuid "413fa3ec-df4d-4e3c-b255-a0442c592fdb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 197 195.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1943,11 +2049,13 @@
 		(uuid "436b3e8a-1ee3-4d2b-abf7-f1ac79aee188")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 365 221.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1963,11 +2071,13 @@
 		(uuid "468a6618-335e-4bb9-8e15-87442abbaac0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 261.76 142.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -1983,11 +2093,13 @@
 		(uuid "4a6e5d66-60ac-407b-a442-e0b738e726bf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 145 47.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2003,11 +2115,13 @@
 		(uuid "5104afd9-fef2-4736-be5b-543c28903490")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 40 147.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2023,11 +2137,13 @@
 		(uuid "5354d532-2d71-47af-a676-cae01c03c1a9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 261.76 147.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2043,11 +2159,13 @@
 		(uuid "5d4865fb-8d2a-4409-a6ee-6b87eaee040d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 261.76 211.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2063,11 +2181,13 @@
 		(uuid "6000f21d-c771-4488-af1b-dcc1a4a77a13")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 292.24 206 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2083,11 +2203,13 @@
 		(uuid "639ba85c-9891-42ee-b56e-863dfe0501dc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 145 236.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2103,11 +2225,13 @@
 		(uuid "657d51e9-3ccb-4d3d-9a4f-e6f77c363718")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 197 63.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2123,11 +2247,13 @@
 		(uuid "6f59bb6a-b705-4125-b6b7-ed5e59c697e5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 197 88.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2143,11 +2269,13 @@
 		(uuid "70ea0213-c25b-416c-8748-5fefb0a6c228")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 145 195.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2163,11 +2291,13 @@
 		(uuid "74594555-698e-4770-a52a-d18dfedd971b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 197 236.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2183,11 +2313,13 @@
 		(uuid "79536794-a29c-4fb8-b83c-7d7fb98e6ef2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 365 137.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2203,11 +2335,13 @@
 		(uuid "7a91153d-be1e-4331-a954-3e9572a4ccc0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 277 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2223,11 +2357,13 @@
 		(uuid "869f2d4b-5cbd-4e59-96ac-d7aae1d8253c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 145 63.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2243,11 +2379,13 @@
 		(uuid "86c88faa-6025-4c6a-a7f8-e0dcb7cdc67b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 292.24 132 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2263,11 +2401,13 @@
 		(uuid "9220bec1-89a6-432d-ab32-799a0699b903")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 145 221.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2283,11 +2423,13 @@
 		(uuid "968bd8d5-f6a5-4434-ac7f-99dc28c0891d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 261.76 73.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2303,11 +2445,13 @@
 		(uuid "9a769d38-ccdb-4db0-8234-2e2a735554f9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 365 47.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2323,11 +2467,13 @@
 		(uuid "9c32762b-3547-4bf0-beeb-79fe53c6ec0f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 365 211.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2343,11 +2489,13 @@
 		(uuid "a07832ab-6fc8-4711-a994-a1b2a46910a5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 197 221.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2363,11 +2511,13 @@
 		(uuid "a2fe2d28-f37e-4a40-afc4-fb806758e0a5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 365 162.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2383,11 +2533,13 @@
 		(uuid "a7b32686-fa97-4c80-89ec-c5df258f479f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 277 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2403,11 +2555,13 @@
 		(uuid "a90570d6-1790-4aea-bab1-9b2498b05eec")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 94 88.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2423,11 +2577,13 @@
 		(uuid "aac451da-3b6d-455a-b99b-08a67a5ebfb2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 40 195.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2443,11 +2599,13 @@
 		(uuid "ac4ce13c-73c3-426f-ae56-bbcbca53be56")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 197 162.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2463,11 +2621,13 @@
 		(uuid "ac8fd2ac-cc7e-4277-9ec1-e10382e5fbe2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 145 88.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2483,11 +2643,13 @@
 		(uuid "b38d8289-a8a9-4bf4-85dd-ac47c2913f63")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 145 211.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2503,11 +2665,13 @@
 		(uuid "b725b27d-20a5-43dc-b540-a9d9b7466b16")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 261.76 132 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2523,11 +2687,13 @@
 		(uuid "b84d89d7-cf29-468f-b8dc-10087958850a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 277 121.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2543,11 +2709,13 @@
 		(uuid "ba1a726c-e3bc-4fe6-972d-fdf430075136")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 94 147.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2563,11 +2731,13 @@
 		(uuid "ba257f17-4fa8-4d8d-a408-23b160d1a841")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 197 147.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2583,11 +2753,13 @@
 		(uuid "c547a534-e168-4f7f-877f-e6be7b800b20")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 292.24 58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2603,11 +2775,13 @@
 		(uuid "c65f45ee-9258-4090-b0b1-5f11611c4907")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 292.24 142.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2623,11 +2797,13 @@
 		(uuid "c6654ed8-b3c6-409f-a04a-de03c55fbfae")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 261.76 63.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2643,11 +2819,13 @@
 		(uuid "c7fa1b6a-9172-4ec5-88e3-94a2c34445a2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 197 121.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2663,11 +2841,13 @@
 		(uuid "c807d12d-1f7d-4152-880d-ef4faa75c129")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 94 236.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2683,11 +2863,13 @@
 		(uuid "c9ddb281-bfbf-4f38-84c6-16f7fb705431")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 261.76 58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2703,11 +2885,13 @@
 		(uuid "cafaa9a8-c19a-4480-b80c-e029320b8d08")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 40 121.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2723,11 +2907,13 @@
 		(uuid "ce07518d-d582-45ad-bf87-4b1c12ee8ae3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 145 162.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2743,11 +2929,13 @@
 		(uuid "d32f7f05-a0c9-47b6-a819-6a7b488f46a1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 261.76 206 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2763,11 +2951,13 @@
 		(uuid "d6b42c08-e66e-4c2c-aaec-bf65bbfb945e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 145 147.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2783,11 +2973,13 @@
 		(uuid "dbea7974-5519-49c6-aa1c-404139f16115")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 365 63.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2803,11 +2995,13 @@
 		(uuid "de4f54a6-42db-4338-aebe-12198d914121")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 40 137.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2823,11 +3017,13 @@
 		(uuid "e2996e86-10e9-4ebb-a485-1101cb8374e6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 145 73.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2843,11 +3039,13 @@
 		(uuid "e5fbd10b-fe89-4c76-8a4b-e759060cd160")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 277 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2863,11 +3061,13 @@
 		(uuid "e5feeba0-4772-4ecc-9bfc-a8106d41197c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 145 121.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2883,11 +3083,13 @@
 		(uuid "ed980d34-25c5-43d8-9fd4-e20fd703c599")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 365 236.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2903,11 +3105,13 @@
 		(uuid "f0272cab-e832-4755-a0c9-908d370d5f59")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 261.76 216.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2923,11 +3127,13 @@
 		(uuid "f0c2407b-52e0-4f1d-b68b-0660afbe0a85")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 40 73.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2943,11 +3149,13 @@
 		(uuid "f34d8eda-4144-4777-bf22-b0e8aef17da1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 292.24 68.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2963,11 +3171,13 @@
 		(uuid "f539761f-414c-419a-8565-2965544a6f4c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 365 147.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -2983,11 +3193,13 @@
 		(uuid "fdb93e7d-d113-4f24-a517-90f3158fdcd7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 40 211.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -3003,11 +3215,13 @@
 		(uuid "fe0d7199-9a00-4501-bf64-d4aa65695590")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 292.24 216.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 	)
@@ -3015,13 +3229,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 145 228.86 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "00422f61-67d1-4be5-b0b5-c4e49dc7db4f")
 		(property "Reference" "R652"
 			(at 150.08 227.59 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3030,6 +3248,8 @@
 		)
 		(property "Value" "10k 1%"
 			(at 150.08 230.13 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3038,65 +3258,79 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 145 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 145 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 145 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 145 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C25804"
 			(at 145 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "JLC Basic"
 			(at 145 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Umbral bajo provisional"
 			(at 145 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3118,13 +3352,17 @@
 		(lib_id "ECU_SensorSafety:Schottky_V")
 		(at 40 203.46 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "13ad55d3-b1dd-433f-a46a-219900cab14c")
 		(property "Reference" "D650"
 			(at 45.08 202.19 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3133,6 +3371,8 @@
 		)
 		(property "Value" "BAT54WS"
 			(at 45.08 204.73 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3141,56 +3381,68 @@
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 40 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 40 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 40 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "BAT54WS-7-F"
 			(at 40 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "Inventario"
 			(at 40 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Clamp positivo; comprobar Vf/I y absorcion de rail"
 			(at 40 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3212,13 +3464,17 @@
 		(lib_id "ECU_SensorSafety:C")
 		(at 365 228.86 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a586cff-6424-436a-b2a8-c0cfa51b77e4")
 		(property "Reference" "C650"
 			(at 370.08 227.59 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3227,6 +3483,8 @@
 		)
 		(property "Value" "100nF 50V"
 			(at 370.08 230.13 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3235,65 +3493,79 @@
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 365 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 365 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 365 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 365 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C14663"
 			(at 365 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "JLC Basic"
 			(at 365 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Desacoplamiento comparador"
 			(at 365 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3315,13 +3587,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 197 228.86 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "1f73dd5e-3265-48a9-a3a5-60672c0d9576")
 		(property "Reference" "R654"
 			(at 202.08 227.59 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3330,6 +3606,8 @@
 		)
 		(property "Value" "100k 1%"
 			(at 202.08 230.13 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3338,56 +3616,68 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 197 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 197 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 197 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C25803"
 			(at 197 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "JLC Basic"
 			(at 197 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Umbral alto provisional"
 			(at 197 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3409,13 +3699,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 145 203.46 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "27e3d2e4-0c9a-43b0-8b9f-d56ec29fad18")
 		(property "Reference" "R651"
 			(at 150.08 202.19 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3424,6 +3718,8 @@
 		)
 		(property "Value" "100k 1%"
 			(at 150.08 204.73 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3432,56 +3728,68 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 145 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 145 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 145 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C25803"
 			(at 145 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "JLC Basic"
 			(at 145 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Umbral bajo provisional"
 			(at 145 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3503,13 +3811,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 145 154.86 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "28aa6ba2-cc73-498a-b917-2a7aa2d5938f")
 		(property "Reference" "R632"
 			(at 150.08 153.59 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3518,6 +3830,8 @@
 		)
 		(property "Value" "10k 1%"
 			(at 150.08 156.13 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3526,65 +3840,79 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 145 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 145 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 145 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 145 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C25804"
 			(at 145 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "JLC Basic"
 			(at 145 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Umbral bajo provisional"
 			(at 145 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3606,13 +3934,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 145 55.46 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c2503de-1c42-4413-be3c-df771655e084")
 		(property "Reference" "R611"
 			(at 150.08 54.19 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3621,6 +3953,8 @@
 		)
 		(property "Value" "100k 1%"
 			(at 150.08 56.73 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3629,56 +3963,68 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 145 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 145 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 145 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C25803"
 			(at 145 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "JLC Basic"
 			(at 145 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Umbral bajo provisional"
 			(at 145 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3700,13 +4046,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 365 55.46 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "2d6c9a94-dd5a-48fc-ad56-dbe20a35f14c")
 		(property "Reference" "R615"
 			(at 370.08 54.19 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3715,6 +4065,8 @@
 		)
 		(property "Value" "10k"
 			(at 370.08 56.73 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3723,65 +4075,79 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 365 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 365 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 365 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 365 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C25804"
 			(at 365 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "JLC Basic"
 			(at 365 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Pull-up 3.3V"
 			(at 365 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3803,13 +4169,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 94 228.86 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "400f4138-7608-4564-8b05-d037057cb14e")
 		(property "Reference" "R650"
 			(at 99.08 227.59 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3818,6 +4188,8 @@
 		)
 		(property "Value" "1M"
 			(at 99.08 230.13 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3826,47 +4198,57 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 94 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 94 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 94 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "Compra"
 			(at 94 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Pull-down, efecto sobre ganancia <0.2% nominal"
 			(at 94 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3888,13 +4270,17 @@
 		(lib_id "ECU_SensorSafety:C")
 		(at 365 80.86 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a609f2b-8c2c-4dec-aac4-1fa6e8252a68")
 		(property "Reference" "C610"
 			(at 370.08 79.59 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3903,6 +4289,8 @@
 		)
 		(property "Value" "100nF 50V"
 			(at 370.08 82.13 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -3911,65 +4299,79 @@
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 365 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 365 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 365 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 365 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C14663"
 			(at 365 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "JLC Basic"
 			(at 365 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Desacoplamiento comparador"
 			(at 365 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3991,13 +4393,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 365 203.46 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "53fd61e4-9732-4b02-9d3e-8fc1cc8adc37")
 		(property "Reference" "R655"
 			(at 370.08 202.19 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4006,6 +4412,8 @@
 		)
 		(property "Value" "10k"
 			(at 370.08 204.73 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4014,65 +4422,79 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 365 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 365 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 365 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 365 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C25804"
 			(at 365 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "JLC Basic"
 			(at 365 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Pull-up 3.3V"
 			(at 365 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4094,13 +4516,17 @@
 		(lib_id "ECU_SensorSafety:Schottky_V")
 		(at 40 228.86 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "566eae6f-eba1-42f9-be2e-844af279e2e8")
 		(property "Reference" "D651"
 			(at 45.08 227.59 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4109,6 +4535,8 @@
 		)
 		(property "Value" "BAT54WS"
 			(at 45.08 230.13 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4117,56 +4545,68 @@
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 40 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 40 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 40 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "BAT54WS-7-F"
 			(at 40 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "Inventario"
 			(at 40 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Clamp negativo; comprobar limites ADC"
 			(at 40 228.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4188,13 +4628,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 94 80.86 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "56b3a333-0041-4e48-a444-0cc487b599c9")
 		(property "Reference" "R610"
 			(at 99.08 79.59 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4203,6 +4647,8 @@
 		)
 		(property "Value" "1M"
 			(at 99.08 82.13 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4211,47 +4657,57 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 94 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 94 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 94 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "Compra"
 			(at 94 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Pull-down, efecto sobre ganancia <0.2% nominal"
 			(at 94 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4273,13 +4729,17 @@
 		(lib_id "ECU_SensorSafety:Schottky_V")
 		(at 40 55.46 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "58adec3a-ce1b-4a7a-a6d8-8d12fd40c33f")
 		(property "Reference" "D610"
 			(at 45.08 54.19 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4288,6 +4748,8 @@
 		)
 		(property "Value" "BAT54WS"
 			(at 45.08 56.73 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4296,56 +4758,68 @@
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 40 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 40 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 40 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "BAT54WS-7-F"
 			(at 40 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "Inventario"
 			(at 40 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Clamp positivo; comprobar Vf/I y absorcion de rail"
 			(at 40 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4367,13 +4841,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 365 129.46 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "602bc204-8f80-47d8-966d-a32fd8e30eed")
 		(property "Reference" "R635"
 			(at 370.08 128.19 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4382,6 +4860,8 @@
 		)
 		(property "Value" "10k"
 			(at 370.08 130.73 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4390,65 +4870,79 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 365 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 365 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 365 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 365 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C25804"
 			(at 365 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "JLC Basic"
 			(at 365 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Pull-up 3.3V"
 			(at 365 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4470,13 +4964,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 94 154.86 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "668ad276-5415-46b3-960d-3ea94e8d0e64")
 		(property "Reference" "R630"
 			(at 99.08 153.59 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4485,6 +4983,8 @@
 		)
 		(property "Value" "1M"
 			(at 99.08 156.13 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4493,47 +4993,57 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 94 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 94 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 94 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "Compra"
 			(at 94 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Pull-down, efecto sobre ganancia <0.2% nominal"
 			(at 94 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4555,13 +5065,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 145 80.86 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "67dd84e0-6b71-4a71-ba29-a768d08245f0")
 		(property "Reference" "R612"
 			(at 150.08 79.59 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4570,6 +5084,8 @@
 		)
 		(property "Value" "10k 1%"
 			(at 150.08 82.13 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4578,65 +5094,79 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 145 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 145 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 145 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 145 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C25804"
 			(at 145 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "JLC Basic"
 			(at 145 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Umbral bajo provisional"
 			(at 145 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4658,13 +5188,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 197 55.46 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e5ab9fa-4b37-4873-b00e-a4aa22068388")
 		(property "Reference" "R613"
 			(at 202.08 54.19 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4673,6 +5207,8 @@
 		)
 		(property "Value" "33k 1%"
 			(at 202.08 56.73 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4681,47 +5217,57 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 197 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 197 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 197 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "Compra"
 			(at 197 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Umbral alto provisional"
 			(at 197 55.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4743,13 +5289,17 @@
 		(lib_id "ECU_SensorSafety:TLV1702_DGK")
 		(at 277 137.08 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ed41766-b93a-4753-a4a7-4040328112e0")
 		(property "Reference" "U630"
 			(at 289.7 123.11 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4758,6 +5308,8 @@
 		)
 		(property "Value" "TLV1702-Q1"
 			(at 289.7 125.65 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4766,56 +5318,68 @@
 		)
 		(property "Footprint" "Package_SO:VSSOP-8_3x3mm_P0.65mm"
 			(at 277 137.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 277 137.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 277 137.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "TLV1702AQDGKRQ1"
 			(at 277 137.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "Inventario"
 			(at 277 137.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Open collector wired-AND: bajo fuera de ventana"
 			(at 277 137.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -4855,13 +5419,17 @@
 		(lib_id "ECU_SensorSafety:Schottky_V")
 		(at 40 80.86 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "83e7c80b-ec7e-4313-b390-cf44644a1e7e")
 		(property "Reference" "D611"
 			(at 45.08 79.59 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4870,6 +5438,8 @@
 		)
 		(property "Value" "BAT54WS"
 			(at 45.08 82.13 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4878,56 +5448,68 @@
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 40 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 40 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 40 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "BAT54WS-7-F"
 			(at 40 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "Inventario"
 			(at 40 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Clamp negativo; comprobar limites ADC"
 			(at 40 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4949,13 +5531,17 @@
 		(lib_id "ECU_SensorSafety:TLV1702_DGK")
 		(at 277 211.08 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "92892af8-797b-439e-a436-5009d7359697")
 		(property "Reference" "U650"
 			(at 289.7 197.11 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4964,6 +5550,8 @@
 		)
 		(property "Value" "TLV1702-Q1"
 			(at 289.7 199.65 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -4972,56 +5560,68 @@
 		)
 		(property "Footprint" "Package_SO:VSSOP-8_3x3mm_P0.65mm"
 			(at 277 211.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 277 211.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 277 211.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "TLV1702AQDGKRQ1"
 			(at 277 211.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "Inventario"
 			(at 277 211.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Open collector wired-AND: bajo fuera de ventana"
 			(at 277 211.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -5061,13 +5661,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 197 80.86 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "96b1aa6f-7f8d-4650-947c-3094a742aece")
 		(property "Reference" "R614"
 			(at 202.08 79.59 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5076,6 +5680,8 @@
 		)
 		(property "Value" "100k 1%"
 			(at 202.08 82.13 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5084,56 +5690,68 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 197 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 197 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 197 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C25803"
 			(at 197 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "JLC Basic"
 			(at 197 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Umbral alto provisional"
 			(at 197 80.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5155,13 +5773,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 197 129.46 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "98583706-036f-4029-9d6f-8a50e81951fe")
 		(property "Reference" "R633"
 			(at 202.08 128.19 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5170,6 +5792,8 @@
 		)
 		(property "Value" "33k 1%"
 			(at 202.08 130.73 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5178,47 +5802,57 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 197 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 197 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 197 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "Compra"
 			(at 197 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Umbral alto provisional"
 			(at 197 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5240,13 +5874,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 145 129.46 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "c2a73cdf-a050-4f73-a71b-29f04d90c09d")
 		(property "Reference" "R631"
 			(at 150.08 128.19 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5255,6 +5893,8 @@
 		)
 		(property "Value" "100k 1%"
 			(at 150.08 130.73 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5263,56 +5903,68 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 145 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 145 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 145 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C25803"
 			(at 145 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "JLC Basic"
 			(at 145 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Umbral bajo provisional"
 			(at 145 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5334,13 +5986,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 197 203.46 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "c432e220-7ffd-4932-bcc5-18de8b90c276")
 		(property "Reference" "R653"
 			(at 202.08 202.19 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5349,6 +6005,8 @@
 		)
 		(property "Value" "33k 1%"
 			(at 202.08 204.73 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5357,47 +6015,57 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 197 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 197 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 197 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "Compra"
 			(at 197 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Umbral alto provisional"
 			(at 197 203.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5419,13 +6087,17 @@
 		(lib_id "ECU_SensorSafety:C")
 		(at 365 154.86 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "d49223f6-afe2-40a7-8253-a3ad8f662301")
 		(property "Reference" "C630"
 			(at 370.08 153.59 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5434,6 +6106,8 @@
 		)
 		(property "Value" "100nF 50V"
 			(at 370.08 156.13 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5442,65 +6116,79 @@
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 365 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 365 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 365 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
 			(at 365 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C14663"
 			(at 365 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "JLC Basic"
 			(at 365 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Desacoplamiento comparador"
 			(at 365 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5522,13 +6210,17 @@
 		(lib_id "ECU_SensorSafety:TLV1702_DGK")
 		(at 277 63.08 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "e6b75892-10cd-4eb5-a29d-0232198fbfdc")
 		(property "Reference" "U610"
 			(at 289.7 49.11 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5537,6 +6229,8 @@
 		)
 		(property "Value" "TLV1702-Q1"
 			(at 289.7 51.65 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5545,56 +6239,68 @@
 		)
 		(property "Footprint" "Package_SO:VSSOP-8_3x3mm_P0.65mm"
 			(at 277 63.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 277 63.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 277 63.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "TLV1702AQDGKRQ1"
 			(at 277 63.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "Inventario"
 			(at 277 63.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Open collector wired-AND: bajo fuera de ventana"
 			(at 277 63.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -5634,13 +6340,17 @@
 		(lib_id "ECU_SensorSafety:R_V")
 		(at 197 154.86 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4a251d4-fb17-486a-8145-4068b6c30d74")
 		(property "Reference" "R634"
 			(at 202.08 153.59 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5649,6 +6359,8 @@
 		)
 		(property "Value" "100k 1%"
 			(at 202.08 156.13 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5657,56 +6369,68 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 197 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 197 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 197 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" "C25803"
 			(at 197 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "JLC Basic"
 			(at 197 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Umbral alto provisional"
 			(at 197 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5728,13 +6452,17 @@
 		(lib_id "ECU_SensorSafety:Schottky_V")
 		(at 40 154.86 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7472903-169a-4805-8498-9604c726b556")
 		(property "Reference" "D631"
 			(at 45.08 153.59 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5743,6 +6471,8 @@
 		)
 		(property "Value" "BAT54WS"
 			(at 45.08 156.13 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5751,56 +6481,68 @@
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 40 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 40 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 40 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "BAT54WS-7-F"
 			(at 40 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "Inventario"
 			(at 40 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Clamp negativo; comprobar limites ADC"
 			(at 40 154.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5822,13 +6564,17 @@
 		(lib_id "ECU_SensorSafety:Schottky_V")
 		(at 40 129.46 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "f76c55cc-d498-42ab-a43b-4c5a6250bbef")
 		(property "Reference" "D630"
 			(at 45.08 128.19 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5837,6 +6583,8 @@
 		)
 		(property "Value" "BAT54WS"
 			(at 45.08 130.73 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
@@ -5845,56 +6593,68 @@
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 40 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 40 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 40 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "MPN" "BAT54WS-7-F"
 			(at 40 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Montaje" "Inventario"
 			(at 40 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(property "Revision" "Clamp positivo; comprobar Vf/I y absorcion de rail"
 			(at 40 129.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1 1)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
