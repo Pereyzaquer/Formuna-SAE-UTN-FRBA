@@ -4296,17 +4296,6 @@
 		)
 		(uuid "3efd0477-fb34-47d2-8f14-f5a06671406a")
 	)
-	(text "BZ1 es solo control: driver y alimentacion del buzzer pendientes."
-		(exclude_from_sim no)
-		(at 345.44 232.41 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5867ff71-fc56-4dac-86cf-169d7514202d")
-	)
 	(text "Botones externos a GND; pull-up interno o externo y debounce en firmware."
 		(exclude_from_sim no)
 		(at 320.802 266.446 0)
@@ -4584,6 +4573,16 @@
 			(type default)
 		)
 		(uuid "09915a0c-6697-4435-b884-db418bc31e13")
+	)
+	(wire
+		(pts
+			(xy 308.61 247.65) (xy 320.04 247.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09e05bde-5766-4d0d-913f-222760d5f176")
 	)
 	(wire
 		(pts
@@ -4944,6 +4943,16 @@
 			(type default)
 		)
 		(uuid "4bf00665-6ec9-4e69-ab67-b006f8c2169d")
+	)
+	(wire
+		(pts
+			(xy 248.92 254) (xy 270.51 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ccbefbb-a1bc-4ea8-aa14-6875c11585ce")
 	)
 	(wire
 		(pts
@@ -5437,16 +5446,6 @@
 	)
 	(wire
 		(pts
-			(xy 387.35 222.25) (xy 377.19 222.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98f35e6e-f205-4039-8756-09d42c42398d")
-	)
-	(wire
-		(pts
 			(xy 189.23 99.06) (xy 181.61 99.06)
 		)
 		(stroke
@@ -5777,16 +5776,6 @@
 	)
 	(wire
 		(pts
-			(xy 387.35 219.71) (xy 377.19 219.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cdcb6ac4-c114-4228-955a-e0b3df80684c")
-	)
-	(wire
-		(pts
 			(xy 591.82 156.21) (xy 610.87 156.21)
 		)
 		(stroke
@@ -6027,6 +6016,16 @@
 	)
 	(wire
 		(pts
+			(xy 308.61 251.46) (xy 320.04 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9eb91ae-cbf9-4030-9f57-c03c45b90fbb")
+	)
+	(wire
+		(pts
 			(xy 297.18 273.05) (xy 297.18 274.32)
 		)
 		(stroke
@@ -6206,6 +6205,16 @@
 		(uuid "0a3bf51b-cfeb-476b-9943-2c2f0819d0a8")
 	)
 	(label "LV_IN"
+		(at 320.04 247.65 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "108a2f00-4a53-4fa4-bd37-ad95e7101d8b")
+	)
+	(label "LV_IN"
 		(at 293.37 132.08 0)
 		(effects
 			(font
@@ -6214,16 +6223,6 @@
 			(justify left bottom)
 		)
 		(uuid "1414fd28-9f62-4384-a4c0-c25818160a15")
-	)
-	(label "BZ1"
-		(at 377.19 219.71 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "14c98d97-99de-4998-a176-994e54626069")
 	)
 	(label "5V_MCU"
 		(at 464.82 290.83 0)
@@ -6274,6 +6273,16 @@
 			(justify left bottom)
 		)
 		(uuid "457f6eed-796b-45bf-a790-3982c3651a2b")
+	)
+	(label "5V_MCU"
+		(at 320.04 251.46 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "61fe0b11-0fe4-4169-9dbc-03aea76a3ae4")
 	)
 	(label "MCU_3V3"
 		(at 293.37 134.62 0)
@@ -10905,85 +10914,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 391.16 219.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ac16189a-6cf4-4f97-ad14-054d9ece0e0e")
-		(property "Reference" "J103"
-			(at 391.16 215.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "BUZZER_DRIVER_INTERFACE"
-			(at 391.16 226.822 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 391.16 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dc86b45f-925b-49d2-b4e3-520db3785110")
-		)
-		(pin "2"
-			(uuid "b8990700-bc6a-4bfb-98a3-3ef6aa4a1cc7")
-		)
-		(instances
-			(project "ECU_FSAE"
-				(path "/dbd8edf6-98c9-4674-b177-8db861721fd6"
-					(reference "J103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ECU_Power:L")
 		(at 636.27 156.21 0)
 		(unit 1)
@@ -12223,84 +12153,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 377.19 222.25 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e452b667-baff-4142-885e-90d9db8d1425")
-		(property "Reference" "#PWR9001"
-			(at 377.19 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 377.19 227.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 377.19 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 377.19 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 377.19 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "350e14cd-a83e-4983-a605-86f22d6235bc")
-		)
-		(instances
-			(project "ECU_FSAE"
-				(path "/dbd8edf6-98c9-4674-b177-8db861721fd6"
-					(reference "#PWR9001")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 706.12 182.88 0)
 		(unit 1)
 		(body_style 1)
@@ -13049,7 +12901,7 @@
 	)
 	(sheet
 		(at 270.51 227.33)
-		(size 13.97 15.24)
+		(size 38.1 30.48)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -13075,7 +12927,7 @@
 			)
 		)
 		(property "Sheetfile" "button_screen_stateleds_buzzer.kicad_sch"
-			(at 270.51 243.1546 0)
+			(at 270.51 258.445 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13123,6 +12975,36 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "BZ1" input
+			(at 270.51 254 180)
+			(uuid "a012c62b-263e-464a-8274-e2174a19a666")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "BUZZER_LV" input
+			(at 308.61 247.65 0)
+			(uuid "6c202c68-167f-4d4f-b602-5dd15c32b9ad")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "BUZZER_5V_LOGIC" input
+			(at 308.61 251.46 0)
+			(uuid "64a4667a-5aa4-42a9-aabd-be54fa161e7c")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify right)
 			)
 		)
 		(instances

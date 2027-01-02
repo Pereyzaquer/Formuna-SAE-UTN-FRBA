@@ -1,0 +1,35 @@
+ECU FSAE - Buzzer RTM | LV regulada 12 V | 02/01/2027
+Base: rama ecu/schematic-pinout del 02/01/2027 o revisión del buzzer anterior.
+Cerrar KiCad. Extraer la carpeta completa en la raíz del repositorio.
+  python ECU_Buzzer_12V/aplicar_buzzer_12v.py --repo . --check
+  python ECU_Buzzer_12V/aplicar_buzzer_12v.py --repo . --apply
+El instalador comprueba hashes y crea respaldo; no toca la PCB ni hace push.
+Si detecta cambios locales, no forzar. Se admiten los cuatro archivos originales
+o los del ZIP anterior, exactamente (salvo CRLF/LF).
+
+Buzzer externo: DB Unlimited IP1072612-1, 12 V, 9-15 V, 120 mA max nominal,
+125 dBA a 10 cm, -20 a +60 C. Alimentación directa LV regulada a 12 V, a
+través de F522 y D574; sin buck adicional. BZ1 activo alto, PD7 (D51).
+J103 Molex 0347920041: 1 positivo, 2 retorno conmutado, 3/4 NC.
+D575 pasa a SMF13A (13 V standoff, 21.5 V clamp a pulso especificado).
+No garantiza limitar tensión del buzzer a 15 V; requiere LV protegida
+y validación de sobretensiones en banco, incluido arranque/apagado.
+Si aparecen picos >15 V en J103, añadir limitador/desconexión de sobretensión.
+F522 pasa a 0451.250MRL (250 mA, 125 V DC), candidato inicial: confirmar
+inrush, temperatura derating, curva I2t y corriente de falla disponible.
+Si no resulta suficiente y cumple coordinación de protección, 500 mA
+es alternativa de la revisión anterior. D574 SS34 SMA y D576 SS34 SMA
+se mantienen (D576 limita picos del cableado, no requiere carga inductiva).
+D574 produce caída; a 120 mA, estimando Vf 0.2-0.5 V y Rfusible fría
+0.5765 ohm, Vbuzzer aprox 11.4-11.7 V (sin pérdidas extra de cable).
+Q1 BUK9Y12-40E y U577 CAHCT1G125QDBVRQ1 se conservan. Buffer 5V_MCU.
+Secuencia de encendido y apagado, nivel sonoro >=90 dBA a 2m, y temperatura
+del buzzer deben comprobarse en el prototipo. Verificar footprint del
+conector y demás piezas antes de fabricar. Stock JLC y precios no comprobados
+en tiempo real. BOM delta contiene piezas y enlaces, no BOM general.
+
+Verificación de archivos: KiCad 10.0.8 exporta netlist y PDF; 176 componentes
+y 285 redes, idénticos conjuntos ref/pin y nombres de redes a revisión buzzer
+anterior. Solo cambios de valores en F522 y D575, y notas. ERC: 198 errores,
+57 advertencias, igual que revisión anterior con librerías estándar.
+El cálculo eléctrico es nominal, no certificación de fabricación ni ensayo.
