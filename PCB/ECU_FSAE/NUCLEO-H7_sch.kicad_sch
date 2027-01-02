@@ -7846,6 +7846,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 91.44) (xy 218.44 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4adcc10-01de-4d07-9d64-409e9474b9af")
+	)
+	(wire
+		(pts
 			(xy 72.39 171.45) (xy 72.39 182.88)
 		)
 		(stroke
@@ -7913,6 +7923,16 @@
 			(type default)
 		)
 		(uuid "d2edd721-9996-4302-8582-d8f3e17e8df1")
+	)
+	(wire
+		(pts
+			(xy 156.21 96.52) (xy 151.13 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dae940d1-dc4b-492d-887c-91f166fd11de")
 	)
 	(wire
 		(pts
@@ -16570,6 +16590,17 @@
 		)
 		(uuid "4b3183ca-15a8-4b66-89d5-fac6a93fd30d")
 	)
+	(hierarchical_label "PI_UART_TX"
+		(shape input)
+		(at 151.13 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "503bc555-e13e-4d53-936e-02c6af40d114")
+	)
 	(hierarchical_label "5V_MCU"
 		(shape output)
 		(at 261.62 53.34 0)
@@ -16800,6 +16831,17 @@
 			(justify right)
 		)
 		(uuid "d9f74f00-4b03-4f8e-8f8d-c234dc4da4e1")
+	)
+	(hierarchical_label "PI_UART_RX"
+		(shape input)
+		(at 218.44 91.44 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "e1cd8012-5336-4c32-b425-22d5d791db8c")
 	)
 	(hierarchical_label "LED_3"
 		(shape passive)
@@ -19294,7 +19336,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_2410_6125Metric"
+		(property "Footprint" "ECU_Inventario:JFC2410TS"
 			(at 36.83 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -19323,6 +19365,39 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C136382"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "JFC2410-1200TS"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Manufacturer" "Shenzhen JDT Fuse"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
 				)
 			)
 		)
